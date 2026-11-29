@@ -118,8 +118,8 @@
 <body class="bg-slate-50 text-slate-900 antialiased pb-20 md:pb-0">
 
     <!-- ===================================================================== -->
-    <!-- CONFIGURATION: WhatsApp number is intentionally blank.                -->
-    <!-- WhatsApp links stay disabled until a real number is supplied.         -->
+    <!-- CONFIGURATION: Temporary WhatsApp demo number is set in the script.   -->
+    <!-- Replace it with the confirmed business number when available.         -->
     <!-- ===================================================================== -->
 
     <!-- 1. STICKY TOP NAVIGATION -->
@@ -932,9 +932,9 @@
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             // -----------------------------------------------------------------
-            // 1. CENTRAL WHATSAPP DEMO NUMBER CONFIG (intentionally blank)
+            // 1. CENTRAL WHATSAPP DEMO NUMBER CONFIG (temporary demo number)
             // -----------------------------------------------------------------
-            const DEMO_WA_NUMBER = '';
+            const DEMO_WA_NUMBER = '7837313315';
             const waConfigured = /^[1-9]\d{7,14}$/.test(DEMO_WA_NUMBER);
 
             // Paste a Google Apps Script web app URL here to enable real submissions.
@@ -1444,15 +1444,25 @@
                 if (!ENQUIRY_WEBHOOK_URL) {
                     leadForm.classList.add('hidden');
                     successBox.classList.remove('hidden');
-                    successTitle.textContent = 'Enquiry Prepared';
-                    successText.textContent = `Thanks, ${name}. Your details are ready below, but the WhatsApp contact channel is not configured yet, so nothing has been sent.`;
                     summaryPre.classList.remove('hidden');
                     summaryPre.textContent = summary;
                     copyBtn.classList.remove('hidden');
                     copyBtn.textContent = 'Copy enquiry details';
-                    waRedirectBtn.classList.add('hidden');
-                    waRedirectBtn.removeAttribute('href');
                     statusEl.classList.add('hidden');
+
+                    if (waConfigured) {
+                        successTitle.textContent = 'Ready to Continue';
+                        successText.textContent = `Thanks, ${name}. Your enquiry is prepared below. Continue on WhatsApp to send it.`;
+                        waRedirectBtn.href = `https://wa.me/${DEMO_WA_NUMBER}?text=${encodeURIComponent(`Hi PapaSystem! I'd like a 48-Hour WhatsApp API Setup.\n${summary}`)}`;
+                        waRedirectBtn.removeAttribute('aria-disabled');
+                        waRedirectBtn.removeAttribute('tabindex');
+                        waRedirectBtn.classList.remove('hidden');
+                    } else {
+                        successTitle.textContent = 'Enquiry Prepared';
+                        successText.textContent = `Thanks, ${name}. Your details are ready below, but the WhatsApp contact channel is not configured yet, so nothing has been sent.`;
+                        waRedirectBtn.classList.add('hidden');
+                        waRedirectBtn.removeAttribute('href');
+                    }
                     return;
                 }
 
