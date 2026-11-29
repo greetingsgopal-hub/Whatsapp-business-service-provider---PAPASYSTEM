@@ -100,6 +100,19 @@
         .chat-animate {
             animation: popIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
         }
+
+        /* Keep anchored sections clear of the sticky header. */
+        section[id],
+        div[id="lead-form"] {
+            scroll-margin-top: 96px;
+        }
+
+        /* Group existing plan deliverables without changing any copy. */
+        .plan-deliverables {
+            border: 1px solid rgba(148, 163, 184, 0.25);
+            border-radius: 1rem;
+            padding: 0.75rem;
+        }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-900 antialiased pb-20 md:pb-0">
@@ -515,7 +528,7 @@
                             </div>
                         </div>
 
-                        <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+                        <ul class="plan-deliverables space-y-3.5 text-sm text-slate-700 mb-8">
                             <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Official Meta Business &amp; API Verification</span></li>
                             <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>1 Custom 3-Step Auto-Reply Chatbot</span></li>
                             <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>3 Meta-Approved Message Templates</span></li>
@@ -554,7 +567,7 @@
                             </div>
                         </div>
 
-                        <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
+                        <ul class="plan-deliverables space-y-3.5 text-sm text-slate-200 mb-8">
                             <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span><strong>Everything in Starter Setup</strong></span></li>
                             <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>Multi-Branch Lead Capture &amp; PDF Brochure Flows</span></li>
                             <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>Meta Ads &amp; Google Sheets Instant Lead Sync</span></li>
@@ -590,7 +603,7 @@
                             </div>
                         </div>
 
-                        <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+                        <ul class="plan-deliverables space-y-3.5 text-sm text-slate-700 mb-8">
                             <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Multiple Official WhatsApp Numbers</span></li>
                             <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Custom CRM, ERP, or Billing Webhook Sync</span></li>
                             <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Unlimited Staff Logins &amp; Role Permissions</span></li>
@@ -746,17 +759,19 @@
                     </p>
 
                     <!-- Lead Form -->
-                    <form id="papa-lead-form" class="space-y-4">
+                    <form id="papa-lead-form" class="space-y-5" novalidate>
                         <div>
                             <label for="lead-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Your Name *</label>
-                            <input type="text" id="lead-name" required placeholder="e.g., Dr. Rajesh Sharma"
+                            <input type="text" id="lead-name" required autocomplete="name" aria-describedby="lead-name-error" placeholder="e.g., Dr. Rajesh Sharma"
                                    class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500">
+                            <p id="lead-name-error" class="hidden mt-1.5 text-xs text-rose-300" role="alert">Please enter your name.</p>
                         </div>
 
                         <div>
                             <label for="lead-business" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Business / Clinic / Brand Name *</label>
-                            <input type="text" id="lead-business" required placeholder="e.g., Apex Dental Clinic, Greater Noida"
+                            <input type="text" id="lead-business" required autocomplete="organization" aria-describedby="lead-business-error" placeholder="e.g., Apex Dental Clinic, Greater Noida"
                                    class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500">
+                            <p id="lead-business-error" class="hidden mt-1.5 text-xs text-rose-300" role="alert">Please enter your business name.</p>
                         </div>
 
                         <div>
@@ -765,15 +780,16 @@
                                 <span class="inline-flex items-center px-3.5 rounded-l-xl bg-slate-700 border border-r-0 border-slate-600 text-slate-200 font-semibold text-sm">
                                     🇮🇳 +91
                                 </span>
-                                <input type="tel" id="lead-phone" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number"
+                                <input type="tel" id="lead-phone" required inputmode="numeric" autocomplete="tel-national" pattern="[6-9][0-9]{9}" maxlength="10" aria-describedby="lead-phone-error" placeholder="10-digit mobile number"
                                        class="w-full px-4 py-3.5 rounded-r-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500">
                             </div>
+                            <p id="lead-phone-error" class="hidden mt-1.5 text-xs text-rose-300" role="alert">Enter a valid 10-digit WhatsApp number.</p>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label for="lead-category" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Business Category *</label>
-                                <select id="lead-category" required
+                                <select id="lead-category" required aria-describedby="lead-category-error"
                                         class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-500">
                                     <option value="Clinic / Hospital">Clinic / Hospital</option>
                                     <option value="Coaching / Institute">Coaching / Institute</option>
@@ -781,6 +797,7 @@
                                     <option value="Retail Store / Salon">Retail Store / Salon</option>
                                     <option value="Other Local Business">Other Local Business</option>
                                 </select>
+                                <p id="lead-category-error" class="hidden mt-1.5 text-xs text-rose-300" role="alert">Choose a business category.</p>
                             </div>
                             <div>
                                 <label for="lead-plan" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Interested Plan</label>
@@ -794,8 +811,10 @@
                             </div>
                         </div>
 
+                        <p id="form-status" class="hidden text-xs text-slate-300" role="status" aria-live="polite"></p>
+
                         <button type="submit"
-                                class="w-full bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-extrabold text-base py-4 px-6 rounded-xl shadow-lg shadow-emerald-500/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 mt-2">
+                                class="w-full bg-[#25D366] hover:bg-[#1ebe5d] disabled:cursor-not-allowed disabled:opacity-60 text-slate-950 font-extrabold text-base py-4 px-6 rounded-xl shadow-lg shadow-emerald-500/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 mt-2">
                             <i class="fa-brands fa-whatsapp text-xl"></i>
                             <span>Prepare My Enquiry</span>
                         </button>
@@ -918,6 +937,11 @@
             // -----------------------------------------------------------------
             const DEMO_WA_NUMBER = '';
             const waConfigured = /^[1-9]\d{7,14}$/.test(DEMO_WA_NUMBER);
+
+            // Paste a Google Apps Script web app URL here to enable real submissions.
+            // It stays blank by default: no enquiry is sent until this is configured.
+            const ENQUIRY_WEBHOOK_URL = '';
+            const SUBMIT_TIMEOUT_MS = 10000;
 
             document.querySelectorAll('[data-wa-link]').forEach(el => {
                 if (!waConfigured) {
@@ -1288,9 +1312,52 @@
             });
 
             // -----------------------------------------------------------------
-            // 8. LOCAL ENQUIRY BUILDER (NO ENDPOINT WHILE WHATSAPP IS BLANK)
+            // 8. STICKY-HEADER-AWARE ANCHOR NAVIGATION
+            // -----------------------------------------------------------------
+            const scrollToSection = (hash) => {
+                if (!hash || hash === '#') return;
+                let target;
+                try {
+                    target = document.querySelector(hash);
+                } catch (err) {
+                    return;
+                }
+                if (!target) return;
+                const header = document.querySelector('header');
+                const offset = (header ? header.getBoundingClientRect().height : 0) + 12;
+                const top = target.getBoundingClientRect().top + window.scrollY - offset;
+                window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
+            };
+
+            document.querySelectorAll('a[href^="#"]').forEach((link) => {
+                link.addEventListener('click', (event) => {
+                    const hash = link.getAttribute('href');
+                    if (!hash || hash === '#') return;
+                    let target;
+                    try {
+                        target = document.querySelector(hash);
+                    } catch (err) {
+                        return;
+                    }
+                    if (!target) return;
+                    event.preventDefault();
+                    history.pushState(null, '', hash);
+                    scrollToSection(hash);
+                    document.getElementById('mobile-menu')?.classList.add('hidden');
+                });
+            });
+
+            window.addEventListener('hashchange', () => scrollToSection(location.hash));
+            if (location.hash) {
+                window.addEventListener('load', () => scrollToSection(location.hash), { once: true });
+            }
+
+            // -----------------------------------------------------------------
+            // 9. ENQUIRY FORM (OPTIONAL WEBHOOK, BLANK UNTIL CONFIGURED)
             // -----------------------------------------------------------------
             const leadForm = document.getElementById('papa-lead-form');
+            const submitBtn = leadForm.querySelector('button[type="submit"]');
+            const statusEl = document.getElementById('form-status');
             const successBox = document.getElementById('form-success-box');
             const successTitle = document.getElementById('form-success-title');
             const successText = document.getElementById('form-success-text');
@@ -1298,6 +1365,40 @@
             const copyBtn = document.getElementById('copy-enquiry-btn');
             const waRedirectBtn = document.getElementById('form-wa-redirect');
             let lastSummary = '';
+            let submitting = false;
+
+            const validationFields = [
+                { el: document.getElementById('lead-name'), error: document.getElementById('lead-name-error') },
+                { el: document.getElementById('lead-business'), error: document.getElementById('lead-business-error') },
+                { el: document.getElementById('lead-phone'), error: document.getElementById('lead-phone-error') },
+                { el: document.getElementById('lead-category'), error: document.getElementById('lead-category-error') }
+            ];
+
+            const showFieldError = (field, show) => {
+                field.error.classList.toggle('hidden', !show);
+                field.el.setAttribute('aria-invalid', show ? 'true' : 'false');
+            };
+
+            const validateForm = () => {
+                let valid = true;
+                validationFields.forEach((field) => {
+                    const invalid = !field.el.value.trim() || !field.el.checkValidity();
+                    showFieldError(field, invalid);
+                    if (invalid) valid = false;
+                });
+                return valid;
+            };
+
+            validationFields.forEach((field) => {
+                field.el.addEventListener('input', () => showFieldError(field, false));
+                field.el.addEventListener('change', () => showFieldError(field, false));
+            });
+
+            const setStatus = (message, tone) => {
+                statusEl.textContent = message;
+                statusEl.className = `mt-1 text-xs ${tone}`;
+                statusEl.classList.remove('hidden');
+            };
 
             copyBtn.addEventListener('click', async () => {
                 if (!lastSummary) return;
@@ -1314,8 +1415,14 @@
                 }
             });
 
-            leadForm.addEventListener('submit', (e) => {
+            leadForm.addEventListener('submit', async (e) => {
                 e.preventDefault();
+                if (submitting) return;
+
+                if (!validateForm()) {
+                    setStatus('Please check the highlighted fields.', 'text-rose-200');
+                    return;
+                }
 
                 const name = document.getElementById('lead-name').value.trim();
                 const business = document.getElementById('lead-business').value.trim();
@@ -1326,30 +1433,68 @@
                 const summary = `Name: ${name}\nBusiness: ${business}\nCategory: ${category}\nPhone: +91 ${phone}\nPlan: ${plan}`;
                 lastSummary = summary;
 
-                leadForm.classList.add('hidden');
-                successBox.classList.remove('hidden');
-                summaryPre.classList.remove('hidden');
-                summaryPre.textContent = summary;
-                copyBtn.classList.remove('hidden');
-                copyBtn.textContent = 'Copy enquiry details';
-                waRedirectBtn.removeAttribute('href');
+                const payload = {
+                    name,
+                    business,
+                    phone: `+91 ${phone}`,
+                    category,
+                    plan,
+                    submittedAt: new Date().toISOString()
+                };
 
-                if (waConfigured) {
-                    successTitle.textContent = 'Ready to Continue';
-                    successText.textContent = `Thanks, ${name}. Your enquiry is prepared below. Continue on WhatsApp to send it.`;
-                    waRedirectBtn.href = `https://wa.me/${DEMO_WA_NUMBER}?text=${encodeURIComponent(`Hi PapaSystem! I'd like a 48-Hour WhatsApp API Setup.\n${summary}`)}`;
-                    waRedirectBtn.removeAttribute('aria-disabled');
-                    waRedirectBtn.removeAttribute('tabindex');
-                    waRedirectBtn.classList.remove('hidden');
-                } else {
+                if (!ENQUIRY_WEBHOOK_URL) {
+                    leadForm.classList.add('hidden');
+                    successBox.classList.remove('hidden');
                     successTitle.textContent = 'Enquiry Prepared';
                     successText.textContent = `Thanks, ${name}. Your details are ready below, but the WhatsApp contact channel is not configured yet, so nothing has been sent.`;
+                    summaryPre.classList.remove('hidden');
+                    summaryPre.textContent = summary;
+                    copyBtn.classList.remove('hidden');
+                    copyBtn.textContent = 'Copy enquiry details';
                     waRedirectBtn.classList.add('hidden');
+                    waRedirectBtn.removeAttribute('href');
+                    statusEl.classList.add('hidden');
+                    return;
+                }
+
+                submitting = true;
+                submitBtn.disabled = true;
+                submitBtn.setAttribute('aria-busy', 'true');
+                setStatus('Sending your enquiry...', 'text-sky-200');
+
+                const controller = new AbortController();
+                const timeout = setTimeout(() => controller.abort(), SUBMIT_TIMEOUT_MS);
+
+                try {
+                    const response = await fetch(ENQUIRY_WEBHOOK_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload),
+                        signal: controller.signal
+                    });
+                    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+                    leadForm.classList.add('hidden');
+                    successBox.classList.remove('hidden');
+                    successTitle.textContent = 'Enquiry Received';
+                    successText.textContent = `Thanks, ${name}. Your enquiry has been submitted.`;
+                    summaryPre.classList.add('hidden');
+                    summaryPre.textContent = '';
+                    copyBtn.classList.add('hidden');
+                    waRedirectBtn.classList.add('hidden');
+                    statusEl.classList.add('hidden');
+                } catch (err) {
+                    setStatus('Your enquiry could not be sent. Please try again.', 'text-rose-200');
+                } finally {
+                    clearTimeout(timeout);
+                    submitting = false;
+                    submitBtn.disabled = false;
+                    submitBtn.removeAttribute('aria-busy');
                 }
             });
 
             // -----------------------------------------------------------------
-            // 9. LEGAL POLICY MODAL VIEWER (DPDP Act, Terms, Refund Policy)
+            // 10. LEGAL POLICY MODAL VIEWER (DPDP Act, Terms, Refund Policy)
             // -----------------------------------------------------------------
             const legalModal = document.getElementById('legal-modal');
             const legalTitle = document.getElementById('legal-modal-title');
