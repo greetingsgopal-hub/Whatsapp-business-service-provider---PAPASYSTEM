@@ -26,14 +26,21 @@
                     },
                     colors: {
                         brand: {
-                            50: '#ecfdf5',
-                            100: '#d1fae5',
-                            200: '#a7f3d0',
-                            500: '#10b981',
-                            600: '#059669',
-                            700: '#047857',
-                            800: '#065f46',
-                            900: '#064e3b',
+                            50: '#f3f6fc',
+                            100: '#e4eaf8',
+                            200: '#c8d5f1',
+                            300: '#9baee0',
+                            400: '#6b83c4',
+                            500: '#3a55a0',
+                            600: '#29407f',
+                            700: '#1d3066',
+                            800: '#14234c',
+                            900: '#0f1b3d',
+                            950: '#081026',
+                        },
+                        accent: {
+                            DEFAULT: '#ff3d8b',
+                            dark: '#e72e79',
                         },
                         whatsapp: {
                             light: '#25D366',
@@ -115,7 +122,7 @@
         }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-900 antialiased pb-20 md:pb-0">
+<body class="bg-white text-brand-900 antialiased pb-20 md:pb-0">
 
     <!-- ===================================================================== -->
     <!-- CONFIGURATION: Temporary WhatsApp demo number is set in the script.   -->
@@ -132,7 +139,7 @@
                         <img src="/assets/papasystem-logo-mark.svg" alt="" aria-hidden="true"
                              class="w-10 h-10 object-contain group-hover:scale-105 transition">
                         <div>
-                            <span class="font-display font-extrabold text-xl tracking-tight text-slate-900 block leading-none">PapaSystem<span class="text-brand-600">.in</span></span>
+                            <span class="font-display font-extrabold text-xl tracking-tight text-brand-900 block leading-none">PapaSystem<span class="text-brand-600">.in</span></span>
                         </div>
                     </a>
                 </div>
@@ -150,11 +157,11 @@
                 <!-- Right CTA & Mobile Menu Button -->
                 <div class="flex items-center gap-2.5">
                     <a data-wa-link="Hi PapaSystem! I want to test the live WhatsApp demo bot." target="_blank" rel="noopener"
-                       class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md shadow-emerald-500/20 transition transform hover:-translate-y-0.5">
+                       class="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md shadow-accent/20 transition transform hover:-translate-y-0.5">
                         <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
                         <span>Try Live Demo Bot</span>
                     </a>
-                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100">
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-brand-100">
                         <i class="fa-solid fa-bars text-lg"></i>
                     </button>
                 </div>
@@ -173,38 +180,38 @@
     </header>
 
     <!-- 2. HERO SECTION + INTERACTIVE LIVE PHONE SIMULATOR -->
-    <section class="relative overflow-hidden bg-gradient-to-b from-white via-brand-50/40 to-slate-50 pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-200/70">
+    <section class="relative overflow-hidden bg-gradient-to-b from-white via-brand-50/40 to-white pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 
                 <!-- Left Copy Column (7 cols) -->
                 <div class="lg:col-span-7 text-center lg:text-left">
                     <!-- Local Trust Pill -->
-                    <div class="inline-flex items-center gap-2 bg-slate-900 text-white text-xs sm:text-sm font-medium px-3.5 py-1.5 rounded-full mb-6 shadow-sm">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <div class="inline-flex items-center gap-2 bg-brand-900 text-white text-xs sm:text-sm font-medium px-3.5 py-1.5 rounded-full mb-6 shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
                         <span>Serving Businesses Across Greater Noida, Noida &amp; Delhi NCR</span>
                     </div>
 
                     <!-- Direct-Response Headline -->
-                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] text-slate-900 tracking-tight leading-[1.12] mb-6">
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] text-brand-900 tracking-tight leading-[1.12] mb-6">
                         Turn Missed WhatsApp Inquiries Into <span class="text-brand-600 underline decoration-brand-200 decoration-4 underline-offset-4">Booked Appointments</span> &amp; Repeat Sales — On Autopilot.
                     </h1>
 
                     <!-- Sub-headline -->
                     <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
-                        We set up your <strong class="text-slate-900 font-semibold">Official WhatsApp Business API</strong>, 24/7 auto-reply chatbot, and bulk broadcast system in <strong class="text-slate-900 font-semibold">48 hours</strong>. No coding, no banned numbers, and <strong class="text-brand-700 font-semibold">zero hidden message markups</strong>.
+                        We set up your <strong class="text-brand-900 font-semibold">Official WhatsApp Business API</strong>, 24/7 auto-reply chatbot, and bulk broadcast system in <strong class="text-brand-900 font-semibold">48 hours</strong>. No coding, no banned numbers, and <strong class="text-brand-700 font-semibold">zero hidden message markups</strong>.
                     </p>
 
                     <!-- Dual CTAs -->
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8">
                         <a data-wa-link="Hi PapaSystem! Show me how the WhatsApp Automation Demo works on my phone." target="_blank" rel="noopener"
-                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-brand-600 hover:bg-brand-700 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-lg shadow-brand-600/25 transition transform hover:-translate-y-0.5">
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-accent hover:bg-accent-dark text-white font-bold text-base px-7 py-4 rounded-2xl shadow-lg shadow-accent/25 transition transform hover:-translate-y-0.5">
                             <i class="fa-brands fa-whatsapp text-xl"></i>
                             <span>Test Live Demo on Your Phone</span>
                             <i class="fa-solid fa-arrow-right text-sm"></i>
                         </a>
                         <a href="#lead-form"
-                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold text-base px-7 py-4 rounded-2xl border border-slate-300 shadow-sm transition">
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-brand-100 text-slate-800 font-semibold text-base px-7 py-4 rounded-2xl border border-slate-300 shadow-sm transition">
                             <i class="fa-regular fa-calendar-check text-brand-600"></i>
                             <span>Book a Free 15-Min Setup Call</span>
                         </a>
@@ -215,21 +222,21 @@
                         <div class="flex items-start gap-2">
                             <i class="fa-solid fa-bolt text-brand-600 mt-1 text-sm"></i>
                             <div class="text-xs sm:text-sm">
-                                <span class="font-bold text-slate-900 block">48-Hour Setup</span>
+                                <span class="font-bold text-brand-900 block">48-Hour Setup</span>
                                 <span class="text-slate-500">100% Done-For-You</span>
                             </div>
                         </div>
                         <div class="flex items-start gap-2">
                             <i class="fa-solid fa-shield-halved text-brand-600 mt-1 text-sm"></i>
                             <div class="text-xs sm:text-sm">
-                                <span class="font-bold text-slate-900 block">Anti-Ban API</span>
+                                <span class="font-bold text-brand-900 block">Anti-Ban API</span>
                                 <span class="text-slate-500">Meta Cloud Verified</span>
                             </div>
                         </div>
                         <div class="flex items-start gap-2">
                             <i class="fa-solid fa-indian-rupee-sign text-brand-600 mt-1 text-sm"></i>
                             <div class="text-xs sm:text-sm">
-                                <span class="font-bold text-slate-900 block">0% Markup</span>
+                                <span class="font-bold text-brand-900 block">0% Markup</span>
                                 <span class="text-slate-500">Direct Meta Billing</span>
                             </div>
                         </div>
@@ -243,7 +250,7 @@
                     </div>
 
                     <!-- Phone Frame -->
-                    <div class="w-full max-w-[360px] bg-slate-900 rounded-[2.5rem] p-3 shadow-2xl shadow-slate-900/25 border-4 border-slate-800">
+                    <div class="w-full max-w-[360px] bg-brand-900 rounded-[2.5rem] p-3 shadow-2xl shadow-brand-900/25 border-4 border-brand-800">
                         <!-- Inner Screen -->
                         <div class="bg-white rounded-[2rem] overflow-hidden flex flex-col h-[520px]">
                             
@@ -258,7 +265,7 @@
                                             <span class="font-semibold text-sm leading-tight">Apex Dental &amp; Skin</span>
                                             <i class="fa-solid fa-circle-check text-[#25D366] text-xs" title="Official Business Account"></i>
                                         </div>
-                                        <span class="text-[11px] text-emerald-100 block">Official Business Account • Online</span>
+                                        <span class="text-[11px] text-brand-100 block">Official Business Account • Online</span>
                                     </div>
                                 </div>
                                 <button id="reset-sim-btn" title="Restart Demo Chat" class="text-xs bg-white/15 hover:bg-white/25 px-2.5 py-1 rounded-lg transition">
@@ -297,7 +304,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-12">
                 <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full">Stop Losing Hot Leads</span>
-                <h2 class="font-display font-extrabold text-[clamp(12px,3.2vw,36px)] whitespace-nowrap text-slate-900 mt-3 mb-4">
+                <h2 class="font-display font-extrabold text-[clamp(12px,3.2vw,36px)] whitespace-nowrap text-brand-900 mt-3 mb-4">
                     Why Normal WhatsApp Fails Growing Businesses
                 </h2>
                 <p class="text-slate-600 text-sm sm:text-base">
@@ -307,57 +314,57 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
                 <!-- Card 1 -->
-                <div class="bg-slate-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-300 transition flex flex-col justify-between">
+                <div class="bg-brand-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-300 transition flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center text-xl mb-5">
                             <i class="fa-solid fa-ban"></i>
                         </div>
                         <div class="text-xs font-semibold text-rose-600 uppercase tracking-wide mb-1">Regular WhatsApp Problem</div>
-                        <h3 class="font-display font-bold text-lg text-slate-900 mb-3">Sudden Number Bans on Broadcasts</h3>
+                        <h3 class="font-display font-bold text-lg text-brand-900 mb-3">Sudden Number Bans on Broadcasts</h3>
                         <p class="text-sm text-slate-600 mb-5">Sending festive offers or reminders via unofficial bulk sender tools gets your primary business SIM permanently banned.</p>
                     </div>
                     <div class="pt-4 border-t border-slate-200 flex items-start gap-2.5">
                         <i class="fa-solid fa-circle-check text-brand-600 mt-0.5"></i>
                         <div class="text-sm">
-                            <span class="font-bold text-slate-900 block">PapaSystem Solution:</span>
+                            <span class="font-bold text-brand-900 block">PapaSystem Solution:</span>
                             <span class="text-slate-600">100% Meta-approved Official Cloud API templates—zero ban risk.</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 2 -->
-                <div class="bg-slate-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-300 transition flex flex-col justify-between">
+                <div class="bg-brand-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-300 transition flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mb-5">
                             <i class="fa-solid fa-clock"></i>
                         </div>
                         <div class="text-xs font-semibold text-amber-600 uppercase tracking-wide mb-1">Regular WhatsApp Problem</div>
-                        <h3 class="font-display font-bold text-lg text-slate-900 mb-3">Slow Replies = Dead Ad Leads</h3>
+                        <h3 class="font-display font-bold text-lg text-brand-900 mb-3">Slow Replies = Dead Ad Leads</h3>
                         <p class="text-sm text-slate-600 mb-5">When a patient or student messages from Instagram/Google Ads after 7 PM, waiting till morning means they already booked your competitor.</p>
                     </div>
                     <div class="pt-4 border-t border-slate-200 flex items-start gap-2.5">
                         <i class="fa-solid fa-circle-check text-brand-600 mt-0.5"></i>
                         <div class="text-sm">
-                            <span class="font-bold text-slate-900 block">PapaSystem Solution:</span>
+                            <span class="font-bold text-brand-900 block">PapaSystem Solution:</span>
                             <span class="text-slate-600">Instant 2-second replies 24/7 with brochures, fees &amp; booking slots.</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 3 -->
-                <div class="bg-slate-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-300 transition flex flex-col justify-between">
+                <div class="bg-brand-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-300 transition flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-xl mb-5">
                             <i class="fa-solid fa-mobile-screen"></i>
                         </div>
                         <div class="text-xs font-semibold text-indigo-600 uppercase tracking-wide mb-1">Regular WhatsApp Problem</div>
-                        <h3 class="font-display font-bold text-lg text-slate-900 mb-3">1 Phone Stuck at Reception</h3>
+                        <h3 class="font-display font-bold text-lg text-brand-900 mb-3">1 Phone Stuck at Reception</h3>
                         <p class="text-sm text-slate-600 mb-5">Your staff passes around one physical phone, misses follow-ups, and takes customer chats with them if they leave.</p>
                     </div>
                     <div class="pt-4 border-t border-slate-200 flex items-start gap-2.5">
                         <i class="fa-solid fa-circle-check text-brand-600 mt-0.5"></i>
                         <div class="text-sm">
-                            <span class="font-bold text-slate-900 block">PapaSystem Solution:</span>
+                            <span class="font-bold text-brand-900 block">PapaSystem Solution:</span>
                             <span class="text-slate-600">One official number with a shared team inbox for 3–10 staff members.</span>
                         </div>
                     </div>
@@ -367,11 +374,11 @@
     </section>
 
     <!-- 4. INTERACTIVE INDUSTRY USE-CASE TABS -->
-    <section id="industries" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/70">
+    <section id="industries" class="py-16 sm:py-24 bg-brand-50 border-b border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-10">
                 <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-100/70 px-3 py-1 rounded-full">Built for NCR Local Businesses</span>
-                <h2 class="font-display font-extrabold text-[clamp(12px,3.2vw,36px)] whitespace-nowrap text-slate-900 mt-3 mb-4">
+                <h2 class="font-display font-extrabold text-[clamp(12px,3.2vw,36px)] whitespace-nowrap text-brand-900 mt-3 mb-4">
                     Pre-Built Automation Flows for Your Industry
                 </h2>
                 <p class="text-slate-600 text-sm sm:text-base">
@@ -381,16 +388,16 @@
 
             <!-- Category Tab Buttons -->
             <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-10" id="industry-tabs">
-                <button data-tab="clinics" class="industry-tab-btn active bg-slate-900 text-white font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-sm transition flex items-center gap-2">
+                <button data-tab="clinics" class="industry-tab-btn active bg-brand-900 text-white font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-sm transition flex items-center gap-2">
                     <i class="fa-solid fa-stethoscope"></i> Clinics &amp; Hospitals
                 </button>
-                <button data-tab="coaching" class="industry-tab-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
+                <button data-tab="coaching" class="industry-tab-btn bg-white text-slate-700 hover:bg-brand-100 border border-slate-200 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
                     <i class="fa-solid fa-graduation-cap"></i> Coaching &amp; Institutes
                 </button>
-                <button data-tab="realestate" class="industry-tab-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
+                <button data-tab="realestate" class="industry-tab-btn bg-white text-slate-700 hover:bg-brand-100 border border-slate-200 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
                     <i class="fa-solid fa-building"></i> Real Estate &amp; Builders
                 </button>
-                <button data-tab="retail" class="industry-tab-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
+                <button data-tab="retail" class="industry-tab-btn bg-white text-slate-700 hover:bg-brand-100 border border-slate-200 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
                     <i class="fa-solid fa-store"></i> Retail Stores &amp; Salons
                 </button>
             </div>
@@ -403,10 +410,10 @@
     </section>
 
     <!-- 5. INTERACTIVE ROI & META COST TRANSPARENCY CALCULATOR -->
-    <section id="calculator" class="py-16 sm:py-24 bg-slate-900 text-white">
+    <section id="calculator" class="py-16 sm:py-24 bg-brand-900 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-950 border border-emerald-800 px-3 py-1 rounded-full">100% Billing Transparency</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-200 bg-brand-950 border border-brand-800 px-3 py-1 rounded-full">100% Billing Transparency</span>
                 <h2 class="font-display font-extrabold text-[clamp(12px,3.2vw,36px)] whitespace-nowrap text-white mt-3 mb-4">
                     Calculate Your Exact Monthly WhatsApp Cost
                 </h2>
@@ -433,13 +440,13 @@
                     </div>
 
                     <!-- Traffic Split Info -->
-                    <div class="bg-slate-900/80 rounded-2xl p-5 border border-slate-700/80 space-y-3 text-xs sm:text-sm">
-                        <div class="font-semibold text-emerald-400 flex items-center gap-2">
+                    <div class="bg-brand-900/80 rounded-2xl p-5 border border-slate-700/80 space-y-3 text-xs sm:text-sm">
+                        <div class="font-semibold text-brand-200 flex items-center gap-2">
                             <i class="fa-solid fa-circle-info"></i> How Meta India Pricing Works (Realistic Mix):
                         </div>
                         <div class="flex justify-between text-slate-300">
                             <span>• First 1,000 Inbound Service Chats / mo:</span>
-                            <span class="font-bold text-emerald-400">FREE (₹0.00)</span>
+                            <span class="font-bold text-brand-200">FREE (₹0.00)</span>
                         </div>
                         <div class="flex justify-between text-slate-300">
                             <span>• Utility Reminders (Meta ₹0.115 + ₹0.10 fee):</span>
@@ -453,8 +460,8 @@
                 </div>
 
                 <!-- Right Cost Breakdown Card (6 cols) -->
-                <div class="lg:col-span-6 bg-white text-slate-900 rounded-2xl p-6 sm:p-8 shadow-xl">
-                    <h3 class="font-display font-bold text-lg text-slate-900 border-b border-slate-200 pb-3 mb-5">
+                <div class="lg:col-span-6 bg-white text-brand-900 rounded-2xl p-6 sm:p-8 shadow-xl">
+                    <h3 class="font-display font-bold text-lg text-brand-900 border-b border-slate-200 pb-3 mb-5">
                         Your Estimated Monthly Breakdown
                     </h3>
 
@@ -465,15 +472,15 @@
                         </div>
                         <div class="flex justify-between items-center">
                             <span class="text-slate-600">Est. Direct Meta API Usage (<span id="billable-count">1,000</span> msgs)</span>
-                            <span id="meta-usage-cost" class="font-bold text-slate-900">₹590</span>
+                            <span id="meta-usage-cost" class="font-bold text-brand-900">₹590</span>
                         </div>
                         <div class="flex justify-between items-center">
                             <span class="text-slate-600">PapaSystem Managed Plan (<span id="recommended-plan-name">Starter</span>)</span>
-                            <span id="papa-plan-cost" class="font-bold text-slate-900">₹2,499</span>
+                            <span id="papa-plan-cost" class="font-bold text-brand-900">₹2,499</span>
                         </div>
                         <div class="pt-3 border-t border-slate-200 flex justify-between items-center text-base">
-                            <span class="font-bold text-slate-900">Total Monthly Investment</span>
-                            <span id="total-monthly-cost" class="font-display font-extrabold text-2xl text-slate-900">₹3,089</span>
+                            <span class="font-bold text-brand-900">Total Monthly Investment</span>
+                            <span id="total-monthly-cost" class="font-display font-extrabold text-2xl text-brand-900">₹3,089</span>
                         </div>
                     </div>
 
@@ -498,7 +505,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-12">
                 <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full">Simple, Honest Pricing</span>
-                <h2 class="font-display font-extrabold text-[clamp(12px,3.2vw,36px)] whitespace-nowrap text-slate-900 mt-3 mb-4">
+                <h2 class="font-display font-extrabold text-[clamp(12px,3.2vw,36px)] whitespace-nowrap text-brand-900 mt-3 mb-4">
                     Done-For-You Setup &amp; Monthly Management
                 </h2>
                 <p class="text-slate-600 text-sm sm:text-base">
@@ -509,17 +516,17 @@
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
                 
                 <!-- Plan 1: Starter Setup -->
-                <div class="bg-slate-50 rounded-3xl p-7 sm:p-8 border border-slate-200 flex flex-col justify-between">
+                <div class="bg-brand-50 rounded-3xl p-7 sm:p-8 border border-slate-200 flex flex-col justify-between">
                     <div>
                         <div class="inline-block text-xs font-bold text-brand-700 bg-brand-100 px-3 py-1 rounded-full mb-4">
                             Founding Pilot Offer
                         </div>
-                        <h3 class="font-display font-bold text-2xl text-slate-900">Starter Setup</h3>
+                        <h3 class="font-display font-bold text-2xl text-brand-900">Starter Setup</h3>
                         <p class="text-sm text-slate-500 mt-1 mb-6">Ideal for single clinics, salons &amp; local shops.</p>
                         
                         <div class="mb-6 pb-6 border-b border-slate-200">
                             <div class="flex items-baseline gap-1">
-                                <span class="font-display font-extrabold text-4xl text-slate-900">₹2,499</span>
+                                <span class="font-display font-extrabold text-4xl text-brand-900">₹2,499</span>
                                 <span class="text-slate-500 text-sm font-medium">/ month</span>
                             </div>
                             <div class="text-xs font-semibold text-slate-700 mt-2 bg-white inline-block px-2.5 py-1 rounded-lg border border-slate-200">
@@ -538,63 +545,63 @@
                     </div>
 
                     <a href="#lead-form" data-select-plan="Starter Setup (₹2,999 Setup + ₹2,499/mo)"
-                       class="w-full text-center bg-white hover:bg-slate-900 hover:text-white text-slate-900 font-bold text-sm py-3.5 px-6 rounded-xl border-2 border-slate-900 transition">
+                       class="w-full text-center bg-white hover:bg-brand-900 hover:text-white text-brand-900 font-bold text-sm py-3.5 px-6 rounded-xl border-2 border-brand-900 transition">
                         Choose Starter Plan
                     </a>
                 </div>
 
                 <!-- Plan 2: Growth Automation (Most Popular) -->
-                <div class="bg-slate-900 text-white rounded-3xl p-7 sm:p-8 border-2 border-brand-500 shadow-2xl shadow-brand-900/15 relative flex flex-col justify-between lg:-translate-y-2">
-                    <div class="absolute -top-3.5 right-6 bg-brand-500 text-slate-950 font-extrabold text-xs uppercase tracking-wider px-3.5 py-1 rounded-full shadow">
+                <div class="bg-brand-900 text-white rounded-3xl p-7 sm:p-8 border-2 border-brand-500 shadow-2xl shadow-brand-900/15 relative flex flex-col justify-between lg:-translate-y-2">
+                    <div class="absolute -top-3.5 right-6 bg-brand-500 text-white font-extrabold text-xs uppercase tracking-wider px-3.5 py-1 rounded-full shadow">
                         Most Popular
                     </div>
 
                     <div>
-                        <div class="inline-block text-xs font-bold text-emerald-300 bg-emerald-950 border border-emerald-800 px-3 py-1 rounded-full mb-4">
+                        <div class="inline-block text-xs font-bold text-brand-200 bg-brand-950 border border-brand-800 px-3 py-1 rounded-full mb-4">
                             Best for Lead Generation
                         </div>
                         <h3 class="font-display font-bold text-2xl text-white">Growth Automation</h3>
                         <p class="text-sm text-slate-400 mt-1 mb-6">For institutes, real estate &amp; busy clinics running ads.</p>
                         
-                        <div class="mb-6 pb-6 border-b border-slate-800">
+                        <div class="mb-6 pb-6 border-b border-brand-800">
                             <div class="flex items-baseline gap-1">
                                 <span class="font-display font-extrabold text-4xl text-white">₹3,999</span>
                                 <span class="text-slate-400 text-sm font-medium">/ month</span>
                             </div>
-                            <div class="text-xs font-semibold text-emerald-300 mt-2 bg-slate-800 inline-block px-2.5 py-1 rounded-lg border border-slate-700">
+                            <div class="text-xs font-semibold text-brand-200 mt-2 bg-slate-800 inline-block px-2.5 py-1 rounded-lg border border-slate-700">
                                 + ₹4,999 One-Time Setup &amp; Ad Integration
                             </div>
                         </div>
 
                         <ul class="plan-deliverables space-y-3.5 text-sm text-slate-200 mb-8">
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span><strong>Everything in Starter Setup</strong></span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>Multi-Branch Lead Capture &amp; PDF Brochure Flows</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>Meta Ads &amp; Google Sheets Instant Lead Sync</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>Automated Post-Visit Google Review Booster</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>10 Approved Templates &amp; Up to 10 Staff Seats</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>4 Managed Broadcast Campaigns / Month</span></li>
-                            <li class="flex items-start gap-2.5 font-semibold text-emerald-300 bg-emerald-950/70 border border-emerald-800/80 p-2.5 rounded-lg"><i class="fa-solid fa-shield-check text-emerald-400 mt-0.5"></i> <span>Meta API Charges Paid Directly to Meta at Actuals (Zero Markup)</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-200 mt-1"></i> <span><strong>Everything in Starter Setup</strong></span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-200 mt-1"></i> <span>Multi-Branch Lead Capture &amp; PDF Brochure Flows</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-200 mt-1"></i> <span>Meta Ads &amp; Google Sheets Instant Lead Sync</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-200 mt-1"></i> <span>Automated Post-Visit Google Review Booster</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-200 mt-1"></i> <span>10 Approved Templates &amp; Up to 10 Staff Seats</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-200 mt-1"></i> <span>4 Managed Broadcast Campaigns / Month</span></li>
+                            <li class="flex items-start gap-2.5 font-semibold text-brand-200 bg-brand-950/70 border border-brand-800/80 p-2.5 rounded-lg"><i class="fa-solid fa-shield-check text-brand-200 mt-0.5"></i> <span>Meta API Charges Paid Directly to Meta at Actuals (Zero Markup)</span></li>
                         </ul>
                     </div>
 
                     <a href="#lead-form" data-select-plan="Growth Automation (₹4,999 Setup + ₹3,999/mo)"
-                       class="w-full text-center bg-brand-500 hover:bg-brand-400 text-slate-950 font-extrabold text-sm py-4 px-6 rounded-xl shadow-lg shadow-brand-500/25 transition">
+                       class="w-full text-center bg-accent hover:bg-accent-dark text-white font-extrabold text-sm py-4 px-6 rounded-xl shadow-lg shadow-accent/25 transition">
                         Get Started With Growth →
                     </a>
                 </div>
 
                 <!-- Plan 3: Multi-Branch / Custom -->
-                <div class="bg-slate-50 rounded-3xl p-7 sm:p-8 border border-slate-200 flex flex-col justify-between">
+                <div class="bg-brand-50 rounded-3xl p-7 sm:p-8 border border-slate-200 flex flex-col justify-between">
                     <div>
                         <div class="inline-block text-xs font-bold text-slate-700 bg-slate-200 px-3 py-1 rounded-full mb-4">
                             Enterprise &amp; Chains
                         </div>
-                        <h3 class="font-display font-bold text-2xl text-slate-900">Multi-Branch / Custom</h3>
+                        <h3 class="font-display font-bold text-2xl text-brand-900">Multi-Branch / Custom</h3>
                         <p class="text-sm text-slate-500 mt-1 mb-6">For hospitals, multi-center academies &amp; builders.</p>
                         
                         <div class="mb-6 pb-6 border-b border-slate-200">
                             <div class="flex items-baseline gap-1">
-                                <span class="font-display font-extrabold text-4xl text-slate-900">₹6,999+</span>
+                                <span class="font-display font-extrabold text-4xl text-brand-900">₹6,999+</span>
                                 <span class="text-slate-500 text-sm font-medium">/ month</span>
                             </div>
                             <div class="text-xs font-semibold text-slate-700 mt-2 bg-white inline-block px-2.5 py-1 rounded-lg border border-slate-200">
@@ -613,7 +620,7 @@
                     </div>
 
                     <a href="#lead-form" data-select-plan="Multi-Branch / Custom (₹6,999+/mo)"
-                       class="w-full text-center bg-white hover:bg-slate-900 hover:text-white text-slate-900 font-bold text-sm py-3.5 px-6 rounded-xl border-2 border-slate-900 transition">
+                       class="w-full text-center bg-white hover:bg-brand-900 hover:text-white text-brand-900 font-bold text-sm py-3.5 px-6 rounded-xl border-2 border-brand-900 transition">
                         Request Custom Quote
                     </a>
                 </div>
@@ -623,11 +630,11 @@
     </section>
 
     <!-- 7. 3-STEP '48-HOUR GO-LIVE' PROCESS TIMELINE -->
-    <section id="how-it-works" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/70">
+    <section id="how-it-works" class="py-16 sm:py-24 bg-brand-50 border-b border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-14">
                 <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-100/70 px-3 py-1 rounded-full">Zero Technical Effort From You</span>
-                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-3 mb-4">
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-brand-900 mt-3 mb-4">
                     From Kickoff to Live Automation in 48 Hours
                 </h2>
                 <p class="text-slate-600 text-sm sm:text-base">
@@ -644,7 +651,7 @@
                     <div class="w-16 h-16 rounded-2xl bg-brand-600 text-white font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-brand-600/25">
                         Day 1
                     </div>
-                    <h3 class="font-display font-bold text-xl text-slate-900 mb-2">15-Minute Kickoff</h3>
+                    <h3 class="font-display font-bold text-xl text-brand-900 mb-2">15-Minute Kickoff</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">
                         Share your GST/Udyam certificate, website, and your dedicated business phone number. We submit your Meta Business verification immediately.
                     </p>
@@ -652,10 +659,10 @@
 
                 <!-- Step 2 -->
                 <div class="relative z-10 bg-white rounded-3xl p-7 border border-slate-200 shadow-sm text-center">
-                    <div class="w-16 h-16 rounded-2xl bg-slate-900 text-white font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-900 text-white font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg">
                         Day 2
                     </div>
-                    <h3 class="font-display font-bold text-xl text-slate-900 mb-2">We Build Everything</h3>
+                    <h3 class="font-display font-bold text-xl text-brand-900 mb-2">We Build Everything</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">
                         We write and get your WhatsApp templates approved, upload your brochures/FAQs, and build your custom interactive auto-reply flows.
                     </p>
@@ -663,10 +670,10 @@
 
                 <!-- Step 3 -->
                 <div class="relative z-10 bg-white rounded-3xl p-7 border border-slate-200 shadow-sm text-center">
-                    <div class="w-16 h-16 rounded-2xl bg-emerald-500 text-slate-950 font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-emerald-500/25">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-500 text-white font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-brand-500/25">
                         Day 3
                     </div>
-                    <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Go Live &amp; Train Staff</h3>
+                    <h3 class="font-display font-bold text-xl text-brand-900 mb-2">Go Live &amp; Train Staff</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">
                         Your official WhatsApp API goes live! We train your reception/sales team in 20 minutes and launch your first customer broadcast.
                     </p>
@@ -683,14 +690,14 @@
                 <!-- Left Column: Top 5 Local Business Objections FAQ (6 cols) -->
                 <div class="lg:col-span-6">
                     <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full">Common Questions</span>
-                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-3 mb-6">
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-900 mt-3 mb-6">
                         Everything Local Business Owners Ask Before Starting
                     </h2>
 
                     <div class="space-y-3" id="faq-accordion">
                         <!-- FAQ 1 -->
                         <div class="border border-slate-200 rounded-2xl overflow-hidden">
-                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-brand-900 bg-brand-50/70 hover:bg-brand-100 transition">
                                 <span>1. Can I use my existing business WhatsApp number?</span>
                                 <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200 rotate-180"></i>
                             </button>
@@ -701,7 +708,7 @@
 
                         <!-- FAQ 2 -->
                         <div class="border border-slate-200 rounded-2xl overflow-hidden">
-                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-brand-900 bg-brand-50/70 hover:bg-brand-100 transition">
                                 <span>2. Will my number get banned for sending bulk broadcasts?</span>
                                 <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
                             </button>
@@ -712,7 +719,7 @@
 
                         <!-- FAQ 3 -->
                         <div class="border border-slate-200 rounded-2xl overflow-hidden">
-                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-brand-900 bg-brand-50/70 hover:bg-brand-100 transition">
                                 <span>3. Do I need technical skills or a computer kept on 24/7?</span>
                                 <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
                             </button>
@@ -723,7 +730,7 @@
 
                         <!-- FAQ 4 -->
                         <div class="border border-slate-200 rounded-2xl overflow-hidden">
-                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-brand-900 bg-brand-50/70 hover:bg-brand-100 transition">
                                 <span>4. How are Meta WhatsApp message charges billed?</span>
                                 <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
                             </button>
@@ -734,7 +741,7 @@
 
                         <!-- FAQ 5 -->
                         <div class="border border-slate-200 rounded-2xl overflow-hidden">
-                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-brand-900 bg-brand-50/70 hover:bg-brand-100 transition">
                                 <span>5. What documents are needed to verify my business?</span>
                                 <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
                             </button>
@@ -746,8 +753,8 @@
                 </div>
 
                 <!-- Right Column: High-Converting Lead Capture Form (6 cols) -->
-                <div id="lead-form" class="lg:col-span-6 bg-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-2xl border border-slate-800">
-                    <div class="inline-flex items-center gap-2 text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-3 py-1 rounded-full mb-4">
+                <div id="lead-form" class="lg:col-span-6 bg-brand-900 text-white rounded-3xl p-6 sm:p-10 shadow-2xl border border-brand-800">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold text-brand-200 bg-brand-950 border border-brand-800 px-3 py-1 rounded-full mb-4">
                         <i class="fa-solid fa-gift"></i> Free 15-Min Setup Audit + Live Demo
                     </div>
                     <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-2">
@@ -813,30 +820,30 @@
                         <p id="form-status" class="hidden text-xs text-slate-300" role="status" aria-live="polite"></p>
 
                         <button type="submit"
-                                class="w-full bg-[#25D366] hover:bg-[#1ebe5d] disabled:cursor-not-allowed disabled:opacity-60 text-slate-950 font-extrabold text-base py-4 px-6 rounded-xl shadow-lg shadow-emerald-500/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 mt-2">
+                                class="w-full bg-accent hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-60 text-white font-extrabold text-base py-4 px-6 rounded-xl shadow-lg shadow-accent/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 mt-2">
                             <i class="fa-brands fa-whatsapp text-xl"></i>
                             <span>Prepare My Enquiry</span>
                         </button>
                     </form>
 
                     <!-- Instant Confirmation State (Hidden until submit) -->
-                    <div id="form-success-box" class="hidden bg-emerald-950/80 border border-emerald-500/50 rounded-2xl p-6 text-center space-y-4">
-                        <div class="w-14 h-14 rounded-full bg-emerald-500 text-slate-950 flex items-center justify-center text-2xl mx-auto">
+                    <div id="form-success-box" class="hidden bg-brand-950/80 border border-brand-500/50 rounded-2xl p-6 text-center space-y-4">
+                        <div class="w-14 h-14 rounded-full bg-brand-500 text-white flex items-center justify-center text-2xl mx-auto">
                             <i class="fa-solid fa-check"></i>
                         </div>
                         <h4 id="form-success-title" class="font-display font-bold text-xl text-white">Your Enquiry Is Ready</h4>
-                        <p id="form-success-text" class="text-sm text-emerald-100 leading-relaxed"></p>
-                        <pre id="form-enquiry-summary" class="hidden text-left text-xs text-emerald-100 bg-emerald-950/60 border border-emerald-800/70 rounded-xl p-4 whitespace-pre-wrap break-words"></pre>
-                        <button type="button" id="copy-enquiry-btn" class="hidden text-xs font-bold text-emerald-950 bg-emerald-300 hover:bg-emerald-200 px-5 py-2.5 rounded-xl transition">Copy enquiry details</button>
+                        <p id="form-success-text" class="text-sm text-brand-100 leading-relaxed"></p>
+                        <pre id="form-enquiry-summary" class="hidden text-left text-xs text-brand-100 bg-brand-950/60 border border-brand-800/70 rounded-xl p-4 whitespace-pre-wrap break-words"></pre>
+                        <button type="button" id="copy-enquiry-btn" class="hidden text-xs font-bold text-brand-950 bg-brand-300 hover:bg-brand-200 px-5 py-2.5 rounded-xl transition">Copy enquiry details</button>
                         <a id="form-wa-redirect" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1"
-                           class="hidden inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-bold text-sm px-6 py-3 rounded-xl transition">
+                           class="hidden inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white font-bold text-sm px-6 py-3 rounded-xl transition">
                             <i class="fa-brands fa-whatsapp text-lg"></i>
                             <span>Open Chat on WhatsApp Now</span>
                         </a>
                     </div>
 
                     <p class="text-[11px] text-slate-400 text-center mt-4">
-                        <i class="fa-solid fa-lock text-emerald-400 mr-1"></i> Your details stay in this browser until a contact channel is configured. Zero spam.
+                        <i class="fa-solid fa-lock text-brand-200 mr-1"></i> Your details stay in this browser until a contact channel is configured. Zero spam.
                     </p>
                 </div>
 
@@ -845,9 +852,9 @@
     </section>
 
     <!-- FOOTER WITH META VERIFICATION LEGAL MODALS -->
-    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+    <footer class="bg-brand-950 text-slate-400 py-12 border-t border-brand-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800/80">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-brand-800/80">
                 <div>
                     <div class="flex items-center gap-2 text-white font-display font-extrabold text-xl mb-3">
                         <img src="/assets/papasystem-logo-mark.svg" alt="" aria-hidden="true" class="w-8 h-8 object-contain">
@@ -871,9 +878,9 @@
                 <div>
                     <h4 class="text-white font-display font-bold text-sm uppercase tracking-wider mb-3">Compliance &amp; Policies</h4>
                     <ul class="space-y-2 text-xs sm:text-sm">
-                        <li><button type="button" data-legal="privacy" class="hover:text-emerald-400 transition text-left">Privacy Policy (DPDP Act Compliant)</button></li>
-                        <li><button type="button" data-legal="terms" class="hover:text-emerald-400 transition text-left">Terms of Service &amp; Anti-Spam Policy</button></li>
-                        <li><button type="button" data-legal="refund" class="hover:text-emerald-400 transition text-left">Refund &amp; Cancellation Policy</button></li>
+                        <li><button type="button" data-legal="privacy" class="hover:text-brand-200 transition text-left">Privacy Policy (DPDP Act Compliant)</button></li>
+                        <li><button type="button" data-legal="terms" class="hover:text-brand-200 transition text-left">Terms of Service &amp; Anti-Spam Policy</button></li>
+                        <li><button type="button" data-legal="refund" class="hover:text-brand-200 transition text-left">Refund &amp; Cancellation Policy</button></li>
                     </ul>
                 </div>
             </div>
@@ -888,38 +895,38 @@
     <!-- STICKY MOBILE BOTTOM CTA BAR (< 768px) -->
     <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white border-t border-slate-200 p-2.5 flex items-center gap-2.5 shadow-[0_-4px_16px_rgba(0,0,0,0.08)]">
         <a data-wa-link="Hi PapaSystem! I want to test the live WhatsApp demo bot." target="_blank" rel="noopener"
-           class="flex-1 bg-[#25D366] active:bg-[#1ebe5d] text-slate-950 font-extrabold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-1.5 shadow-sm">
+           class="flex-1 bg-accent active:bg-accent-dark text-white font-extrabold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-1.5 shadow-sm">
             <i class="fa-brands fa-whatsapp text-base"></i>
             <span>Test Live Demo</span>
         </a>
         <a href="#lead-form"
-           class="w-[42%] bg-slate-900 active:bg-slate-800 text-white font-bold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-1.5">
-            <i class="fa-solid fa-phone-volume text-emerald-400"></i>
+           class="w-[42%] bg-brand-900 active:bg-brand-800 text-white font-bold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-phone-volume text-brand-200"></i>
             <span>Free Setup Call</span>
         </a>
     </div>
 
     <!-- DESKTOP FLOATING WHATSAPP WIDGET -->
     <a data-wa-link="Hi PapaSystem! I'm visiting papasystem.in and want to see a live demo." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
-       class="hidden md:flex fixed bottom-6 right-6 z-40 items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-extrabold text-sm px-5 py-3.5 rounded-full shadow-2xl shadow-emerald-600/30 transition transform hover:scale-105">
+       class="hidden md:flex fixed bottom-6 right-6 z-40 items-center gap-2.5 bg-accent hover:bg-accent-dark text-white font-extrabold text-sm px-5 py-3.5 rounded-full shadow-2xl shadow-accent/30 transition transform hover:scale-105">
         <i class="fa-brands fa-whatsapp text-2xl"></i>
         <span>Chat With Live Bot</span>
     </a>
 
     <!-- LEGAL POLICY MODAL (For Meta Verification & DPDP Compliance) -->
-    <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-brand-950/75 backdrop-blur-sm flex items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
-            <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
-                <h3 id="legal-modal-title" class="font-display font-bold text-lg text-slate-900">Legal Policy</h3>
-                <button id="close-legal-modal" class="w-9 h-9 rounded-xl bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 flex items-center justify-center">
+            <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-brand-50">
+                <h3 id="legal-modal-title" class="font-display font-bold text-lg text-brand-900">Legal Policy</h3>
+                <button id="close-legal-modal" class="w-9 h-9 rounded-xl bg-white border border-slate-200 text-slate-600 hover:bg-brand-100 flex items-center justify-center">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
             <div id="legal-modal-body" class="p-6 overflow-y-auto text-sm text-slate-600 space-y-4 leading-relaxed">
                 <!-- Populated dynamically via JS -->
             </div>
-            <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end">
-                <button id="close-legal-btn" class="bg-slate-900 text-white font-semibold text-xs px-5 py-2.5 rounded-xl hover:bg-slate-800">
+            <div class="px-6 py-3.5 border-t border-slate-200 bg-brand-50 flex justify-end">
+                <button id="close-legal-btn" class="bg-brand-900 text-white font-semibold text-xs px-5 py-2.5 rounded-xl hover:bg-slate-800">
                     Close Window
                 </button>
             </div>
@@ -985,7 +992,7 @@
 
                 const bubble = document.createElement('div');
                 bubble.className = sender === 'user'
-                    ? 'bg-whatsapp-bubble text-slate-900 rounded-2xl rounded-tr-sm px-3.5 py-2.5 max-w-[85%] shadow-sm'
+                    ? 'bg-whatsapp-bubble text-brand-900 rounded-2xl rounded-tr-sm px-3.5 py-2.5 max-w-[85%] shadow-sm'
                     : 'bg-white text-slate-800 rounded-2xl rounded-tl-sm px-3.5 py-2.5 max-w-[88%] shadow-sm border border-slate-100';
 
                 bubble.innerHTML = `
@@ -1005,7 +1012,7 @@
                 options.forEach(opt => {
                     const btn = document.createElement('button');
                     btn.type = 'button';
-                    btn.className = 'w-full bg-white hover:bg-emerald-50 text-[#075E54] font-semibold text-xs py-2 px-3 rounded-xl border border-slate-200 shadow-xs transition flex items-center justify-center gap-1.5';
+                    btn.className = 'w-full bg-white hover:bg-brand-50 text-brand-900 font-semibold text-xs py-2 px-3 rounded-xl border border-brand-200 shadow-xs transition flex items-center justify-center gap-1.5';
                     btn.innerHTML = `<i class="${opt.icon}"></i> <span>${opt.label}</span>`;
                     btn.addEventListener('click', () => handleSimAction(opt.action, opt.label));
                     buttonsArea.appendChild(btn);
@@ -1045,7 +1052,7 @@
                             <div class="bg-slate-100 rounded-lg p-2 mb-1.5 flex items-center gap-2 border border-slate-200">
                                 <i class="fa-solid fa-file-pdf text-rose-600 text-lg"></i>
                                 <div>
-                                    <div class="font-bold text-slate-900 text-xs">Treatments_&_Fee_Guide.pdf</div>
+                                    <div class="font-bold text-brand-900 text-xs">Treatments_&_Fee_Guide.pdf</div>
                                     <div class="text-[10px] text-slate-500">1.2 MB • Sent instantly</div>
                                 </div>
                             </div>
@@ -1161,7 +1168,7 @@
                 const waHref = waConfigured ? `https://wa.me/${DEMO_WA_NUMBER}?text=${encodeURIComponent(data.waMsg)}` : '';
                 const waCta = waConfigured
                     ? `<a href="${waHref}" target="_blank" rel="noopener"
-                           class="inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-extrabold text-sm px-6 py-3.5 rounded-xl shadow-md transition">
+                           class="inline-flex items-center gap-2.5 bg-accent hover:bg-accent-dark text-white font-extrabold text-sm px-6 py-3.5 rounded-xl shadow-md transition">
                            <i class="fa-brands fa-whatsapp text-lg"></i>
                            <span>Test This Flow on WhatsApp</span>
                        </a>`
@@ -1176,7 +1183,7 @@
                             <span class="inline-block text-xs font-bold text-brand-700 bg-brand-50 border border-brand-200 px-3 py-1 rounded-full">
                                 ${data.badge}
                             </span>
-                            <h3 class="font-display font-extrabold text-xl sm:text-3xl text-slate-900 leading-snug">
+                            <h3 class="font-display font-extrabold text-xl sm:text-3xl text-brand-900 leading-snug">
                                 ${data.title}
                             </h3>
                             <p class="text-sm sm:text-base text-slate-600">
@@ -1197,11 +1204,11 @@
                             </div>
                         </div>
 
-                        <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-6 sm:p-7 space-y-5">
-                            <div class="text-xs font-bold uppercase tracking-wider text-emerald-400">Expected Impact After 48-Hr Setup</div>
+                        <div class="lg:col-span-5 bg-brand-900 text-white rounded-2xl p-6 sm:p-7 space-y-5">
+                            <div class="text-xs font-bold uppercase tracking-wider text-brand-200">Expected Impact After 48-Hr Setup</div>
                             <div class="grid grid-cols-3 gap-3 text-center">
                                 <div class="bg-slate-800 rounded-xl p-3.5 border border-slate-700">
-                                    <div class="font-display font-extrabold text-xl sm:text-2xl text-emerald-400">${data.metric1.value}</div>
+                                    <div class="font-display font-extrabold text-xl sm:text-2xl text-brand-200">${data.metric1.value}</div>
                                     <div class="text-[11px] text-slate-300 mt-1">${data.metric1.label}</div>
                                 </div>
                                 <div class="bg-slate-800 rounded-xl p-3.5 border border-slate-700">
@@ -1209,12 +1216,12 @@
                                     <div class="text-[11px] text-slate-300 mt-1">${data.metric2.label}</div>
                                 </div>
                                 <div class="bg-slate-800 rounded-xl p-3.5 border border-slate-700">
-                                    <div class="font-display font-extrabold text-xl sm:text-2xl text-emerald-400">${data.metric3.value}</div>
+                                    <div class="font-display font-extrabold text-xl sm:text-2xl text-brand-200">${data.metric3.value}</div>
                                     <div class="text-[11px] text-slate-300 mt-1">${data.metric3.label}</div>
                                 </div>
                             </div>
                             <div class="bg-slate-800/70 border border-slate-700/80 rounded-xl p-4 text-xs text-slate-300 leading-relaxed">
-                                <i class="fa-solid fa-wand-magic-sparkles text-emerald-400 mr-1.5"></i>
+                                <i class="fa-solid fa-wand-magic-sparkles text-brand-200 mr-1.5"></i>
                                 <strong>Included in Setup:</strong> Custom flow design, template copywriting, Meta approval, and 20-minute staff training.
                             </div>
                         </div>
@@ -1225,11 +1232,11 @@
             tabButtons.forEach(btn => {
                 btn.addEventListener('click', () => {
                     tabButtons.forEach(b => {
-                        b.classList.remove('bg-slate-900', 'text-white', 'shadow-sm');
+                        b.classList.remove('bg-brand-900', 'text-white', 'shadow-sm');
                         b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
                     });
                     btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
-                    btn.classList.add('bg-slate-900', 'text-white', 'shadow-sm');
+                    btn.classList.add('bg-brand-900', 'text-white', 'shadow-sm');
                     renderIndustryTab(btn.getAttribute('data-tab'));
                 });
             });
