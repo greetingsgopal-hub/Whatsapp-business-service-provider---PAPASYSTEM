@@ -1,0 +1,28 @@
+:root{--ink:#0b1220;--slate:#1e293b;--muted:#64748b;--line:#e2e8f0;--paper:#f8fafc;--green:#0f9d58;--green-soft:#eafaf0;--max:820px}
+*{box-sizing:border-box}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(100% - 36px,var(--max));margin-inline:auto}
+.top{padding:22px 0;border-bottom:1px solid var(--line);background:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.08rem;letter-spacing:-.03em}
+.brand span{color:var(--green)}
+.top nav{display:flex;gap:18px;font-size:.84rem;font-weight:650;color:#475569;flex-wrap:wrap}
+main{padding:44px 0 72px}
+h1{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.035em;line-height:1.15;margin:0 0 8px}
+.updated{color:var(--muted);font-size:.85rem;margin:0 0 32px}
+h2{font-size:1.22rem;letter-spacing:-.02em;margin:34px 0 10px}
+h3{font-size:1rem;margin:22px 0 6px}
+p,li{color:#334155;font-size:.95rem}
+ul{padding-left:22px}
+li{margin:6px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 14px 40px rgba(11,18,32,.05)}
+.note{background:var(--green-soft);border:1px solid #c7efd8;border-radius:12px;padding:14px 16px;color:#155e3b;font-size:.88rem;margin:20px 0}
+.placeholder{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:14px 16px;color:#9a3412;font-size:.86rem;margin:20px 0}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.88rem}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f1f5f9;font-weight:750}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.82rem;background:#fff}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:600px){.card{padding:22px 18px}main{padding:30px 0 56px}}
