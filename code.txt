@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PapaSystem | Official WhatsApp Business API & Automation in Greater Noida & NCR</title>
+    <meta name="description" content="Get Official WhatsApp Business API, 24/7 auto-reply chatbots, and bulk broadcast setup in 48 hours for clinics, coaching institutes & businesses in Greater Noida, Noida & Delhi NCR.">
+    
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            200: '#a7f3d0',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                        },
+                        whatsapp: {
+                            light: '#25D366',
+                            dark: '#128C7E',
+                            bg: '#EFEAE2',
+                            bubble: '#D9FDD3'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- LocalBusiness Schema for Greater Noida & NCR SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "PapaSystem",
+      "url": "https://papasystem.in",
+      "description": "Done-For-You Official WhatsApp Business API & Automation setup in 48 hours for local businesses in Greater Noida, Noida & Delhi NCR.",
+      "areaServed": ["Greater Noida", "Noida", "Ghaziabad", "Delhi NCR"],
+      "priceRange": "₹2499 - ₹6999"
+    }
+    </script>
+
+    <style>
+        /* Custom subtle WhatsApp chat wallpaper pattern */
+        .wa-wallpaper {
+            background-color: #EFEAE2;
+            background-image: radial-gradient(#d5cec2 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+
+        /* Custom range slider styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            background: #059669;
+            border: 4px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+            cursor: pointer;
+            margin-top: -8px;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 8px;
+            cursor: pointer;
+            background: #d1fae5;
+            border-radius: 999px;
+        }
+
+        /* Smooth message pop-in animation */
+        @keyframes popIn {
+            0% { opacity: 0; transform: translateY(8px) scale(0.97); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .chat-animate {
+            animation: popIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased pb-20 md:pb-0">
+
+    <!-- ===================================================================== -->
+    <!-- CONFIGURATION BANNER / EASY EDIT NOTE IN CODE:                        -->
+    <!-- Replace DEMO_WA_NUMBER in the <script> tag at the bottom with your    -->
+    <!-- live RichAutomate demo bot number (e.g., 919876543210).               -->
+    <!-- ===================================================================== -->
+
+    <!-- 1. STICKY TOP NAVIGATION -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Left: Logo & Official Badge -->
+                <div class="flex items-center gap-3">
+                    <a href="#" class="flex items-center gap-2.5 group">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-600 to-brand-800 flex items-center justify-center text-white shadow-md shadow-brand-600/20 group-hover:scale-105 transition">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-xl tracking-tight text-slate-900 block leading-none">PapaSystem<span class="text-brand-600">.in</span></span>
+                            <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-brand-700 bg-brand-50 border border-brand-200 px-1.5 py-0.5 rounded-md mt-1">
+                                <i class="fa-solid fa-circle-check text-[10px]"></i> Official WhatsApp Cloud API Partner
+                            </span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Center Navigation Links (Desktop) -->
+                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
+                    <a href="#problem-solution" class="hover:text-brand-600 transition">Why Cloud API</a>
+                    <a href="#industries" class="hover:text-brand-600 transition">Industries</a>
+                    <a href="#calculator" class="hover:text-brand-600 transition">Cost Calculator</a>
+                    <a href="#pricing" class="hover:text-brand-600 transition">Pricing</a>
+                    <a href="#how-it-works" class="hover:text-brand-600 transition">How It Works</a>
+                    <a href="#faq" class="hover:text-brand-600 transition">FAQ</a>
+                </nav>
+
+                <!-- Right CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-2.5">
+                    <a href="#" data-wa-link="Hi PapaSystem! I want to test the live WhatsApp demo bot." target="_blank" rel="noopener"
+                       class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md shadow-emerald-500/20 transition transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
+                        <span>Try Live Demo Bot</span>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#problem-solution" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Why Cloud API</a>
+            <a href="#industries" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Industries (NCR)</a>
+            <a href="#calculator" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Meta Cost Calculator</a>
+            <a href="#pricing" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Transparent Pricing</a>
+            <a href="#how-it-works" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">48-Hour Setup</a>
+            <a href="#faq" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">FAQ</a>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION + INTERACTIVE LIVE PHONE SIMULATOR -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-white via-brand-50/40 to-slate-50 pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Copy Column (7 cols) -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <!-- Local Trust Pill -->
+                    <div class="inline-flex items-center gap-2 bg-slate-900 text-white text-xs sm:text-sm font-medium px-3.5 py-1.5 rounded-full mb-6 shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>Serving Businesses Across Greater Noida, Noida &amp; Delhi NCR</span>
+                    </div>
+
+                    <!-- Direct-Response Headline -->
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] text-slate-900 tracking-tight leading-[1.12] mb-6">
+                        Turn Missed WhatsApp Inquiries Into <span class="text-brand-600 underline decoration-brand-200 decoration-4 underline-offset-4">Booked Appointments</span> &amp; Repeat Sales — On Autopilot.
+                    </h1>
+
+                    <!-- Sub-headline -->
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+                        We set up your <strong class="text-slate-900 font-semibold">Official WhatsApp Business API</strong>, 24/7 auto-reply chatbot, and bulk broadcast system in <strong class="text-slate-900 font-semibold">48 hours</strong>. No coding, no banned numbers, and <strong class="text-brand-700 font-semibold">zero hidden message markups</strong>.
+                    </p>
+
+                    <!-- Dual CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8">
+                        <a href="#" data-wa-link="Hi PapaSystem! Show me how the WhatsApp Automation Demo works on my phone." target="_blank" rel="noopener"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-brand-600 hover:bg-brand-700 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-lg shadow-brand-600/25 transition transform hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Test Live Demo on Your Phone</span>
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                        <a href="#lead-form"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold text-base px-7 py-4 rounded-2xl border border-slate-300 shadow-sm transition">
+                            <i class="fa-regular fa-calendar-check text-brand-600"></i>
+                            <span>Book a Free 15-Min Setup Call</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Micro-Points -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-6 max-w-xl mx-auto lg:mx-0 pt-4 border-t border-slate-200/80 text-left">
+                        <div class="flex items-start gap-2">
+                            <i class="fa-solid fa-bolt text-brand-600 mt-1 text-sm"></i>
+                            <div class="text-xs sm:text-sm">
+                                <span class="font-bold text-slate-900 block">48-Hour Setup</span>
+                                <span class="text-slate-500">100% Done-For-You</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <i class="fa-solid fa-shield-halved text-brand-600 mt-1 text-sm"></i>
+                            <div class="text-xs sm:text-sm">
+                                <span class="font-bold text-slate-900 block">Anti-Ban API</span>
+                                <span class="text-slate-500">Meta Cloud Verified</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <i class="fa-solid fa-indian-rupee-sign text-brand-600 mt-1 text-sm"></i>
+                            <div class="text-xs sm:text-sm">
+                                <span class="font-bold text-slate-900 block">0% Markup</span>
+                                <span class="text-slate-500">Direct Meta Billing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Phone Simulator Column (5 cols) -->
+                <div class="lg:col-span-5 flex flex-col items-center">
+                    <div class="text-xs font-semibold uppercase tracking-wider text-brand-700 bg-brand-100/80 px-3 py-1 rounded-full mb-3 flex items-center gap-1.5">
+                        <i class="fa-solid fa-hand-pointer"></i> Tap the buttons below to test live!
+                    </div>
+
+                    <!-- Phone Frame -->
+                    <div class="w-full max-w-[360px] bg-slate-900 rounded-[2.5rem] p-3 shadow-2xl shadow-slate-900/25 border-4 border-slate-800">
+                        <!-- Inner Screen -->
+                        <div class="bg-white rounded-[2rem] overflow-hidden flex flex-col h-[520px]">
+                            
+                            <!-- WhatsApp Top Header -->
+                            <div class="bg-[#075E54] text-white px-4 py-3 flex items-center justify-between">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-9 h-9 rounded-full bg-white text-[#075E54] font-bold flex items-center justify-center text-sm shadow">
+                                        <i class="fa-solid fa-tooth"></i>
+                                    </div>
+                                    <div>
+                                        <div class="flex items-center gap-1">
+                                            <span class="font-semibold text-sm leading-tight">Apex Dental &amp; Skin</span>
+                                            <i class="fa-solid fa-circle-check text-[#25D366] text-xs" title="Official Business Account"></i>
+                                        </div>
+                                        <span class="text-[11px] text-emerald-100 block">Official Business Account • Online</span>
+                                    </div>
+                                </div>
+                                <button id="reset-sim-btn" title="Restart Demo Chat" class="text-xs bg-white/15 hover:bg-white/25 px-2.5 py-1 rounded-lg transition">
+                                    <i class="fa-solid fa-rotate-right"></i>
+                                </button>
+                            </div>
+
+                            <!-- Chat Message Stream -->
+                            <div id="sim-chat-body" class="flex-1 wa-wallpaper p-3.5 overflow-y-auto space-y-3 text-xs sm:text-[13px]">
+                                <!-- Initial Messages injected by JS -->
+                            </div>
+
+                            <!-- Interactive Quick Reply Buttons Area -->
+                            <div id="sim-buttons-area" class="bg-slate-100 border-t border-slate-200 p-2.5 space-y-1.5">
+                                <!-- Buttons injected by JS -->
+                            </div>
+
+                            <!-- Mock Input Bar -->
+                            <div class="bg-white px-3 py-2 border-t border-slate-200 flex items-center justify-between text-slate-400 text-xs">
+                                <span>Tap a button above to reply...</span>
+                                <div class="w-7 h-7 rounded-full bg-[#075E54] text-white flex items-center justify-center">
+                                    <i class="fa-solid fa-paper-plane text-[11px]"></i>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PROBLEM VS. SOLUTION STRIP -->
+    <section id="problem-solution" class="py-16 sm:py-20 bg-white border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full">Stop Losing Hot Leads</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-3 mb-4">
+                    Why Normal WhatsApp Fails Growing Businesses
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Using a regular phone app for business leads to blocked numbers, slow replies, and zero tracking. Upgrade to Meta’s Official Cloud API without touching a single line of code.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-300 transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-ban"></i>
+                        </div>
+                        <div class="text-xs font-semibold text-rose-600 uppercase tracking-wide mb-1">Regular WhatsApp Problem</div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-3">Sudden Number Bans on Broadcasts</h3>
+                        <p class="text-sm text-slate-600 mb-5">Sending festive offers or reminders via unofficial bulk sender tools gets your primary business SIM permanently banned.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200 flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-brand-600 mt-0.5"></i>
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-900 block">PapaSystem Solution:</span>
+                            <span class="text-slate-600">100% Meta-approved Official Cloud API templates—zero ban risk.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-300 transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div class="text-xs font-semibold text-amber-600 uppercase tracking-wide mb-1">Regular WhatsApp Problem</div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-3">Slow Replies = Dead Ad Leads</h3>
+                        <p class="text-sm text-slate-600 mb-5">When a patient or student messages from Instagram/Google Ads after 7 PM, waiting till morning means they already booked your competitor.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200 flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-brand-600 mt-0.5"></i>
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-900 block">PapaSystem Solution:</span>
+                            <span class="text-slate-600">Instant 2-second replies 24/7 with brochures, fees &amp; booking slots.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover:border-brand-300 transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                        </div>
+                        <div class="text-xs font-semibold text-indigo-600 uppercase tracking-wide mb-1">Regular WhatsApp Problem</div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 mb-3">1 Phone Stuck at Reception</h3>
+                        <p class="text-sm text-slate-600 mb-5">Your staff passes around one physical phone, misses follow-ups, and takes customer chats with them if they leave.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200 flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-brand-600 mt-0.5"></i>
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-900 block">PapaSystem Solution:</span>
+                            <span class="text-slate-600">One official number with a shared team inbox for 3–10 staff members.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE INDUSTRY USE-CASE TABS -->
+    <section id="industries" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-100/70 px-3 py-1 rounded-full">Built for NCR Local Businesses</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-3 mb-4">
+                    Pre-Built Automation Flows for Your Industry
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    We don’t hand you a blank software screen. Select your business type below to see the exact WhatsApp system we deploy for you in 48 hours.
+                </p>
+            </div>
+
+            <!-- Category Tab Buttons -->
+            <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-10" id="industry-tabs">
+                <button data-tab="clinics" class="industry-tab-btn active bg-slate-900 text-white font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-sm transition flex items-center gap-2">
+                    <i class="fa-solid fa-stethoscope"></i> Clinics &amp; Hospitals
+                </button>
+                <button data-tab="coaching" class="industry-tab-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap"></i> Coaching &amp; Institutes
+                </button>
+                <button data-tab="realestate" class="industry-tab-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
+                    <i class="fa-solid fa-building"></i> Real Estate &amp; Builders
+                </button>
+                <button data-tab="retail" class="industry-tab-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
+                    <i class="fa-solid fa-store"></i> Retail Stores &amp; Salons
+                </button>
+            </div>
+
+            <!-- Dynamic Tab Panel Container -->
+            <div id="industry-panel" class="bg-white rounded-3xl border border-slate-200 shadow-xl shadow-slate-200/40 p-6 sm:p-10">
+                <!-- Content populated via JS for instant snappy switching -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. INTERACTIVE ROI & META COST TRANSPARENCY CALCULATOR -->
+    <section id="calculator" class="py-16 sm:py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-950 border border-emerald-800 px-3 py-1 rounded-full">100% Billing Transparency</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-3 mb-4">
+                    Calculate Your Exact Monthly WhatsApp Cost
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Traditional NCR agencies charge ₹15,000–₹25,000/month and hide message markups. With PapaSystem, you pay Meta’s raw rates directly and save up to 70%.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-slate-800/70 border border-slate-700/80 rounded-3xl p-6 sm:p-10">
+                
+                <!-- Left Controls (6 cols) -->
+                <div class="lg:col-span-6 space-y-7">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <label for="chat-slider" class="text-sm font-semibold text-slate-200">Monthly Customer Chats &amp; Broadcasts</label>
+                            <span id="slider-value-badge" class="bg-brand-600 text-white font-display font-bold text-lg px-3.5 py-1 rounded-xl">2,000 msgs</span>
+                        </div>
+                        <input id="chat-slider" type="range" min="500" max="10000" step="250" value="2000" class="w-full my-3">
+                        <div class="flex justify-between text-xs text-slate-400">
+                            <span>500 / mo</span>
+                            <span>5,000 / mo</span>
+                            <span>10,000 / mo</span>
+                        </div>
+                    </div>
+
+                    <!-- Traffic Split Info -->
+                    <div class="bg-slate-900/80 rounded-2xl p-5 border border-slate-700/80 space-y-3 text-xs sm:text-sm">
+                        <div class="font-semibold text-emerald-400 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-info"></i> How Meta India Pricing Works (Realistic Mix):
+                        </div>
+                        <div class="flex justify-between text-slate-300">
+                            <span>• First 1,000 Inbound Service Chats / mo:</span>
+                            <span class="font-bold text-emerald-400">FREE (₹0.00)</span>
+                        </div>
+                        <div class="flex justify-between text-slate-300">
+                            <span>• Utility Reminders (Meta ₹0.115 + ₹0.10 fee):</span>
+                            <span class="font-medium text-white">~₹0.22 / msg</span>
+                        </div>
+                        <div class="flex justify-between text-slate-300">
+                            <span>• Marketing Broadcasts (Meta ₹0.86 + ₹0.10 fee):</span>
+                            <span class="font-medium text-white">~₹0.96 / msg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Cost Breakdown Card (6 cols) -->
+                <div class="lg:col-span-6 bg-white text-slate-900 rounded-2xl p-6 sm:p-8 shadow-xl">
+                    <h3 class="font-display font-bold text-lg text-slate-900 border-b border-slate-200 pb-3 mb-5">
+                        Your Estimated Monthly Breakdown
+                    </h3>
+
+                    <div class="space-y-3.5 text-sm mb-6">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">1,000 Inbound Service Replies</span>
+                            <span class="font-bold text-brand-600 bg-brand-50 px-2.5 py-0.5 rounded-md">₹0 (Free by Meta)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Est. Direct Meta API Usage (<span id="billable-count">1,000</span> msgs)</span>
+                            <span id="meta-usage-cost" class="font-bold text-slate-900">₹590</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">PapaSystem Managed Plan (<span id="recommended-plan-name">Starter</span>)</span>
+                            <span id="papa-plan-cost" class="font-bold text-slate-900">₹2,499</span>
+                        </div>
+                        <div class="pt-3 border-t border-slate-200 flex justify-between items-center text-base">
+                            <span class="font-bold text-slate-900">Total Monthly Investment</span>
+                            <span id="total-monthly-cost" class="font-display font-extrabold text-2xl text-slate-900">₹3,089</span>
+                        </div>
+                    </div>
+
+                    <!-- Savings Highlight Banner -->
+                    <div class="bg-brand-50 border border-brand-200 rounded-xl p-4 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs font-semibold text-brand-800 uppercase block">vs. Traditional NCR Agency (₹20,000/mo)</span>
+                            <span class="font-display font-extrabold text-xl sm:text-2xl text-brand-700">You Save <span id="monthly-savings">₹16,911</span>/mo</span>
+                        </div>
+                        <div class="w-11 h-11 rounded-full bg-brand-600 text-white flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-piggy-bank"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. TRANSPARENT 3-CARD PRICING TABLE -->
+    <section id="pricing" class="py-16 sm:py-24 bg-white border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full">Simple, Honest Pricing</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-3 mb-4">
+                    Done-For-You Setup &amp; Monthly Management
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    No lock-in contracts. Meta API conversation charges are billed directly to your debit/credit card inside Meta Business Manager at actuals.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                
+                <!-- Plan 1: Starter Setup -->
+                <div class="bg-slate-50 rounded-3xl p-7 sm:p-8 border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-block text-xs font-bold text-brand-700 bg-brand-100 px-3 py-1 rounded-full mb-4">
+                            Founding Pilot Offer
+                        </div>
+                        <h3 class="font-display font-bold text-2xl text-slate-900">Starter Setup</h3>
+                        <p class="text-sm text-slate-500 mt-1 mb-6">Ideal for single clinics, salons &amp; local shops.</p>
+                        
+                        <div class="mb-6 pb-6 border-b border-slate-200">
+                            <div class="flex items-baseline gap-1">
+                                <span class="font-display font-extrabold text-4xl text-slate-900">₹2,499</span>
+                                <span class="text-slate-500 text-sm font-medium">/ month</span>
+                            </div>
+                            <div class="text-xs font-semibold text-slate-700 mt-2 bg-white inline-block px-2.5 py-1 rounded-lg border border-slate-200">
+                                + ₹2,999 One-Time Setup &amp; Meta Verification
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Official Meta Business &amp; API Verification</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>1 Custom 3-Step Auto-Reply Chatbot</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>3 Meta-Approved Message Templates</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Shared Team Inbox (Up to 3 Staff)</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>1 Managed Broadcast Campaign / Month</span></li>
+                            <li class="flex items-start gap-2.5 font-semibold text-brand-800 bg-brand-50 p-2 rounded-lg"><i class="fa-solid fa-shield-check text-brand-600 mt-0.5"></i> <span>Meta API Charges Paid Directly to Meta at Actuals (Zero Markup)</span></li>
+                        </ul>
+                    </div>
+
+                    <a href="#lead-form" data-select-plan="Starter Setup (₹2,999 Setup + ₹2,499/mo)"
+                       class="w-full text-center bg-white hover:bg-slate-900 hover:text-white text-slate-900 font-bold text-sm py-3.5 px-6 rounded-xl border-2 border-slate-900 transition">
+                        Choose Starter Plan
+                    </a>
+                </div>
+
+                <!-- Plan 2: Growth Automation (Most Popular) -->
+                <div class="bg-slate-900 text-white rounded-3xl p-7 sm:p-8 border-2 border-brand-500 shadow-2xl shadow-brand-900/15 relative flex flex-col justify-between lg:-translate-y-2">
+                    <div class="absolute -top-3.5 right-6 bg-brand-500 text-slate-950 font-extrabold text-xs uppercase tracking-wider px-3.5 py-1 rounded-full shadow">
+                        Most Popular
+                    </div>
+
+                    <div>
+                        <div class="inline-block text-xs font-bold text-emerald-300 bg-emerald-950 border border-emerald-800 px-3 py-1 rounded-full mb-4">
+                            Best for Lead Generation
+                        </div>
+                        <h3 class="font-display font-bold text-2xl text-white">Growth Automation</h3>
+                        <p class="text-sm text-slate-400 mt-1 mb-6">For institutes, real estate &amp; busy clinics running ads.</p>
+                        
+                        <div class="mb-6 pb-6 border-b border-slate-800">
+                            <div class="flex items-baseline gap-1">
+                                <span class="font-display font-extrabold text-4xl text-white">₹3,999</span>
+                                <span class="text-slate-400 text-sm font-medium">/ month</span>
+                            </div>
+                            <div class="text-xs font-semibold text-emerald-300 mt-2 bg-slate-800 inline-block px-2.5 py-1 rounded-lg border border-slate-700">
+                                + ₹4,999 One-Time Setup &amp; Ad Integration
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span><strong>Everything in Starter Setup</strong></span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>Multi-Branch Lead Capture &amp; PDF Brochure Flows</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>Meta Ads &amp; Google Sheets Instant Lead Sync</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>Automated Post-Visit Google Review Booster</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>10 Approved Templates &amp; Up to 10 Staff Seats</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> <span>4 Managed Broadcast Campaigns / Month</span></li>
+                            <li class="flex items-start gap-2.5 font-semibold text-emerald-300 bg-emerald-950/70 border border-emerald-800/80 p-2.5 rounded-lg"><i class="fa-solid fa-shield-check text-emerald-400 mt-0.5"></i> <span>Meta API Charges Paid Directly to Meta at Actuals (Zero Markup)</span></li>
+                        </ul>
+                    </div>
+
+                    <a href="#lead-form" data-select-plan="Growth Automation (₹4,999 Setup + ₹3,999/mo)"
+                       class="w-full text-center bg-brand-500 hover:bg-brand-400 text-slate-950 font-extrabold text-sm py-4 px-6 rounded-xl shadow-lg shadow-brand-500/25 transition">
+                        Get Started With Growth →
+                    </a>
+                </div>
+
+                <!-- Plan 3: Multi-Branch / Custom -->
+                <div class="bg-slate-50 rounded-3xl p-7 sm:p-8 border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-block text-xs font-bold text-slate-700 bg-slate-200 px-3 py-1 rounded-full mb-4">
+                            Enterprise &amp; Chains
+                        </div>
+                        <h3 class="font-display font-bold text-2xl text-slate-900">Multi-Branch / Custom</h3>
+                        <p class="text-sm text-slate-500 mt-1 mb-6">For hospitals, multi-center academies &amp; builders.</p>
+                        
+                        <div class="mb-6 pb-6 border-b border-slate-200">
+                            <div class="flex items-baseline gap-1">
+                                <span class="font-display font-extrabold text-4xl text-slate-900">₹6,999+</span>
+                                <span class="text-slate-500 text-sm font-medium">/ month</span>
+                            </div>
+                            <div class="text-xs font-semibold text-slate-700 mt-2 bg-white inline-block px-2.5 py-1 rounded-lg border border-slate-200">
+                                Custom Setup Based on Branches &amp; CRM
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Multiple Official WhatsApp Numbers</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Custom CRM, ERP, or Billing Webhook Sync</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Unlimited Staff Logins &amp; Role Permissions</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Priority Same-Day WhatsApp &amp; Call Support</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-600 mt-1"></i> <span>Dedicated Account Manager in NCR</span></li>
+                            <li class="flex items-start gap-2.5 font-semibold text-brand-800 bg-brand-50 p-2 rounded-lg"><i class="fa-solid fa-shield-check text-brand-600 mt-0.5"></i> <span>Meta API Charges Paid Directly to Meta at Actuals</span></li>
+                        </ul>
+                    </div>
+
+                    <a href="#lead-form" data-select-plan="Multi-Branch / Custom (₹6,999+/mo)"
+                       class="w-full text-center bg-white hover:bg-slate-900 hover:text-white text-slate-900 font-bold text-sm py-3.5 px-6 rounded-xl border-2 border-slate-900 transition">
+                        Request Custom Quote
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. 3-STEP '48-HOUR GO-LIVE' PROCESS TIMELINE -->
+    <section id="how-it-works" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-100/70 px-3 py-1 rounded-full">Zero Technical Effort From You</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-3 mb-4">
+                    From Kickoff to Live Automation in 48 Hours
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    You focus on running your business. Our team handles Meta verification, template copywriting, chatbot logic, and staff training.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                <!-- Connector line on desktop -->
+                <div class="hidden md:block absolute top-12 left-[16%] right-[16%] h-0.5 bg-gradient-to-r from-brand-200 via-brand-500 to-brand-200 z-0"></div>
+
+                <!-- Step 1 -->
+                <div class="relative z-10 bg-white rounded-3xl p-7 border border-slate-200 shadow-sm text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-600 text-white font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-brand-600/25">
+                        Day 1
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-2">15-Minute Kickoff</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Share your GST/Udyam certificate, website, and your dedicated business phone number. We submit your Meta Business verification immediately.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative z-10 bg-white rounded-3xl p-7 border border-slate-200 shadow-sm text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-slate-900 text-white font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg">
+                        Day 2
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-2">We Build Everything</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        We write and get your WhatsApp templates approved, upload your brochures/FAQs, and build your custom interactive auto-reply flows.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative z-10 bg-white rounded-3xl p-7 border border-slate-200 shadow-sm text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-emerald-500 text-slate-950 font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-emerald-500/25">
+                        Day 3
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Go Live &amp; Train Staff</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Your official WhatsApp API goes live! We train your reception/sales team in 20 minutes and launch your first customer broadcast.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FAQ ACCORDION + HIGH-CONVERTING LEAD CAPTURE FORM -->
+    <section id="faq" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left Column: Top 5 Local Business Objections FAQ (6 cols) -->
+                <div class="lg:col-span-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full">Common Questions</span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-3 mb-6">
+                        Everything Local Business Owners Ask Before Starting
+                    </h2>
+
+                    <div class="space-y-3" id="faq-accordion">
+                        <!-- FAQ 1 -->
+                        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                                <span>1. Can I use my existing business WhatsApp number?</span>
+                                <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200 rotate-180"></i>
+                            </button>
+                            <div class="faq-content p-5 pt-2 text-sm text-slate-600 leading-relaxed bg-white">
+                                Yes! You can migrate your existing phone number to the Official WhatsApp Cloud API. We simply take a backup and delete the consumer WhatsApp app account on that number first, or you can start fresh with a dedicated number.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 2 -->
+                        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                                <span>2. Will my number get banned for sending bulk broadcasts?</span>
+                                <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
+                            </button>
+                            <div class="faq-content hidden p-5 pt-2 text-sm text-slate-600 leading-relaxed bg-white">
+                                No. Bans happen when businesses use unofficial Chrome extensions or cracked bulk sender software. With PapaSystem, every broadcast goes through Meta’s Official Cloud API using pre-approved templates sent to your opted-in customers.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 3 -->
+                        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                                <span>3. Do I need technical skills or a computer kept on 24/7?</span>
+                                <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
+                            </button>
+                            <div class="faq-content hidden p-5 pt-2 text-sm text-slate-600 leading-relaxed bg-white">
+                                Not at all. Your chatbot runs 100% on Meta’s cloud servers—even if your phone is switched off or has no internet. Whenever a human reply is needed, your staff can chat from any browser or mobile app.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 4 -->
+                        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                                <span>4. How are Meta WhatsApp message charges billed?</span>
+                                <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
+                            </button>
+                            <div class="faq-content hidden p-5 pt-2 text-sm text-slate-600 leading-relaxed bg-white">
+                                You attach your own debit or credit card directly inside your Meta Business Manager. You get 1,000 free user-initiated service replies every month, and any extra messages are billed directly by Meta at actuals (₹0.115 for utility reminders, ₹0.86 for marketing) plus a tiny ₹0.10/msg platform fee.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 5 -->
+                        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                            <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-display font-bold text-sm sm:text-base text-slate-900 bg-slate-50/70 hover:bg-slate-100 transition">
+                                <span>5. What documents are needed to verify my business?</span>
+                                <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
+                            </button>
+                            <div class="faq-content hidden p-5 pt-2 text-sm text-slate-600 leading-relaxed bg-white">
+                                Any standard Indian business proof—such as a GST Certificate, Udyam MSME Registration, Shop &amp; Establishment License, or Incorporation Certificate—along with a basic website or active Facebook Business page.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: High-Converting Lead Capture Form (6 cols) -->
+                <div id="lead-form" class="lg:col-span-6 bg-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-2xl border border-slate-800">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold text-emerald-400 bg-emerald-950 border border-emerald-800 px-3 py-1 rounded-full mb-4">
+                        <i class="fa-solid fa-gift"></i> Free 15-Min Setup Audit + Live Demo
+                    </div>
+                    <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-2">
+                        Get Your 48-Hour WhatsApp Setup Plan
+                    </h3>
+                    <p class="text-slate-300 text-sm mb-6">
+                        Fill in your details below. We’ll send a customized demo flow for your business directly to your WhatsApp within 15 minutes.
+                    </p>
+
+                    <!-- Lead Form -->
+                    <form id="papa-lead-form" class="space-y-4">
+                        <div>
+                            <label for="lead-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Your Name *</label>
+                            <input type="text" id="lead-name" required placeholder="e.g., Dr. Rajesh Sharma"
+                                   class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500">
+                        </div>
+
+                        <div>
+                            <label for="lead-business" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Business / Clinic / Brand Name *</label>
+                            <input type="text" id="lead-business" required placeholder="e.g., Apex Dental Clinic, Greater Noida"
+                                   class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500">
+                        </div>
+
+                        <div>
+                            <label for="lead-phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">WhatsApp Number (+91) *</label>
+                            <div class="flex">
+                                <span class="inline-flex items-center px-3.5 rounded-l-xl bg-slate-700 border border-r-0 border-slate-600 text-slate-200 font-semibold text-sm">
+                                    🇮🇳 +91
+                                </span>
+                                <input type="tel" id="lead-phone" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="9876543210"
+                                       class="w-full px-4 py-3.5 rounded-r-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="lead-category" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Business Category *</label>
+                                <select id="lead-category" required
+                                        class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-500">
+                                    <option value="Clinic / Hospital">Clinic / Hospital</option>
+                                    <option value="Coaching / Institute">Coaching / Institute</option>
+                                    <option value="Real Estate / Builder">Real Estate / Builder</option>
+                                    <option value="Retail Store / Salon">Retail Store / Salon</option>
+                                    <option value="Other Local Business">Other Local Business</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="lead-plan" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Interested Plan</label>
+                                <select id="lead-plan"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-500">
+                                    <option value="Starter Setup (₹2,999 Setup + ₹2,499/mo)">Starter (₹2,499/mo)</option>
+                                    <option value="Growth Automation (₹4,999 Setup + ₹3,999/mo)" selected>Growth (₹3,999/mo)</option>
+                                    <option value="Multi-Branch / Custom (₹6,999+/mo)">Multi-Branch Custom</option>
+                                    <option value="Not Sure — Need Guidance">Not Sure Yet</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit"
+                                class="w-full bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-extrabold text-base py-4 px-6 rounded-xl shadow-lg shadow-emerald-500/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 mt-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Get Free Demo &amp; 48-Hour Setup Plan</span>
+                        </button>
+                    </form>
+
+                    <!-- Instant Confirmation State (Hidden until submit) -->
+                    <div id="form-success-box" class="hidden bg-emerald-950/80 border border-emerald-500/50 rounded-2xl p-6 text-center space-y-4">
+                        <div class="w-14 h-14 rounded-full bg-emerald-500 text-slate-950 flex items-center justify-center text-2xl mx-auto">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-xl text-white">Request Received!</h4>
+                        <p id="form-success-text" class="text-sm text-emerald-100 leading-relaxed"></p>
+                        <a id="form-wa-redirect" href="#" target="_blank" rel="noopener"
+                           class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-bold text-sm px-6 py-3 rounded-xl transition">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Open Chat on WhatsApp Now</span>
+                        </a>
+                    </div>
+
+                    <p class="text-[11px] text-slate-400 text-center mt-4">
+                        <i class="fa-solid fa-lock text-emerald-400 mr-1"></i> 100% DPDP Act Compliant. Zero spam—we only message you regarding your setup inquiry.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER WITH META VERIFICATION LEGAL MODALS -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800/80">
+                <div>
+                    <div class="flex items-center gap-2 text-white font-display font-extrabold text-xl mb-3">
+                        <i class="fa-brands fa-whatsapp text-brand-500 text-2xl"></i>
+                        <span>PapaSystem<span class="text-brand-500">.in</span></span>
+                    </div>
+                    <p class="text-xs sm:text-sm leading-relaxed text-slate-400">
+                        Done-For-You Official WhatsApp Business API, 24/7 auto-reply chatbots, and compliant broadcast automation for businesses across Greater Noida, Noida, Ghaziabad &amp; Delhi NCR.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-display font-bold text-sm uppercase tracking-wider mb-3">Quick Links</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm">
+                        <li><a href="#industries" class="hover:text-white transition">Industry Automation Flows</a></li>
+                        <li><a href="#calculator" class="hover:text-white transition">Meta API Cost Calculator</a></li>
+                        <li><a href="#pricing" class="hover:text-white transition">48-Hour Setup Pricing</a></li>
+                        <li><a href="#lead-form" class="hover:text-white transition">Book Free Setup Call</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-display font-bold text-sm uppercase tracking-wider mb-3">Compliance &amp; Policies</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm">
+                        <li><button type="button" data-legal="privacy" class="hover:text-emerald-400 transition text-left">Privacy Policy (DPDP Act Compliant)</button></li>
+                        <li><button type="button" data-legal="terms" class="hover:text-emerald-400 transition text-left">Terms of Service &amp; Anti-Spam Policy</button></li>
+                        <li><button type="button" data-legal="refund" class="hover:text-emerald-400 transition text-left">Refund &amp; Cancellation Policy</button></li>
+                    </ul>
+                    <p class="text-xs text-slate-500 mt-4">
+                        <i class="fa-solid fa-location-dot text-brand-500 mr-1"></i> Greater Noida, Uttar Pradesh, India
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> PapaSystem.in. All rights reserved.</p>
+                <p>WhatsApp is a registered trademark of Meta Platforms, Inc. PapaSystem operates as an independent automation implementation partner.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY MOBILE BOTTOM CTA BAR (< 768px) -->
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white border-t border-slate-200 p-2.5 flex items-center gap-2.5 shadow-[0_-4px_16px_rgba(0,0,0,0.08)]">
+        <a href="#" data-wa-link="Hi PapaSystem! I want to test the live WhatsApp demo bot." target="_blank" rel="noopener"
+           class="flex-1 bg-[#25D366] active:bg-[#1ebe5d] text-slate-950 font-extrabold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-1.5 shadow-sm">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>Test Live Demo</span>
+        </a>
+        <a href="#lead-form"
+           class="w-[42%] bg-slate-900 active:bg-slate-800 text-white font-bold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-phone-volume text-emerald-400"></i>
+            <span>Free Setup Call</span>
+        </a>
+    </div>
+
+    <!-- DESKTOP FLOATING WHATSAPP WIDGET -->
+    <a href="#" data-wa-link="Hi PapaSystem! I'm visiting papasystem.in and want to see a live demo." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+       class="hidden md:flex fixed bottom-6 right-6 z-40 items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-extrabold text-sm px-5 py-3.5 rounded-full shadow-2xl shadow-emerald-600/30 transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span>Chat With Live Bot</span>
+    </a>
+
+    <!-- LEGAL POLICY MODAL (For Meta Verification & DPDP Compliance) -->
+    <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+            <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+                <h3 id="legal-modal-title" class="font-display font-bold text-lg text-slate-900">Legal Policy</h3>
+                <button id="close-legal-modal" class="w-9 h-9 rounded-xl bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="legal-modal-body" class="p-6 overflow-y-auto text-sm text-slate-600 space-y-4 leading-relaxed">
+                <!-- Populated dynamically via JS -->
+            </div>
+            <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end">
+                <button id="close-legal-btn" class="bg-slate-900 text-white font-semibold text-xs px-5 py-2.5 rounded-xl hover:bg-slate-800">
+                    Close Window
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE JAVASCRIPT LOGIC                                          -->
+    <!-- ===================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // -----------------------------------------------------------------
+            // 1. CENTRAL WHATSAPP DEMO NUMBER CONFIG (Update once when ready)
+            // -----------------------------------------------------------------
+            const DEMO_WA_NUMBER = '919876543210'; // Replace with your live RichAutomate demo number
+
+            document.querySelectorAll('[data-wa-link]').forEach(el => {
+                const msg = encodeURIComponent(el.getAttribute('data-wa-link'));
+                el.href = `https://wa.me/${DEMO_WA_NUMBER}?text=${msg}`;
+            });
+
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // -----------------------------------------------------------------
+            // 2. MOBILE MENU TOGGLE
+            // -----------------------------------------------------------------
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
+
+            // -----------------------------------------------------------------
+            // 3. HERO INTERACTIVE WHATSAPP SIMULATOR
+            // -----------------------------------------------------------------
+            const chatBody = document.getElementById('sim-chat-body');
+            const buttonsArea = document.getElementById('sim-buttons-area');
+            const resetSimBtn = document.getElementById('reset-sim-btn');
+
+            function getTimeNow() {
+                return new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+            }
+
+            function appendMessage(sender, htmlText) {
+                const wrapper = document.createElement('div');
+                wrapper.className = `flex ${sender === 'user' ? 'justify-end' : 'justify-start'} chat-animate`;
+
+                const bubble = document.createElement('div');
+                bubble.className = sender === 'user'
+                    ? 'bg-whatsapp-bubble text-slate-900 rounded-2xl rounded-tr-sm px-3.5 py-2.5 max-w-[85%] shadow-sm'
+                    : 'bg-white text-slate-800 rounded-2xl rounded-tl-sm px-3.5 py-2.5 max-w-[88%] shadow-sm border border-slate-100';
+
+                bubble.innerHTML = `
+                    <div>${htmlText}</div>
+                    <div class="text-[10px] text-slate-400 text-right mt-1 flex items-center justify-end gap-1">
+                        <span>${getTimeNow()}</span>
+                        ${sender === 'user' ? '<i class="fa-solid fa-check-double text-sky-500"></i>' : ''}
+                    </div>
+                `;
+                wrapper.appendChild(bubble);
+                chatBody.appendChild(wrapper);
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }
+
+            function renderSimButtons(options) {
+                buttonsArea.innerHTML = '';
+                options.forEach(opt => {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = 'w-full bg-white hover:bg-emerald-50 text-[#075E54] font-semibold text-xs py-2 px-3 rounded-xl border border-slate-200 shadow-xs transition flex items-center justify-center gap-1.5';
+                    btn.innerHTML = `<i class="${opt.icon}"></i> <span>${opt.label}</span>`;
+                    btn.addEventListener('click', () => handleSimAction(opt.action, opt.label));
+                    buttonsArea.appendChild(btn);
+                });
+            }
+
+            function handleSimAction(action, label) {
+                appendMessage('user', label);
+                buttonsArea.innerHTML = '<div class="text-center text-xs text-slate-400 py-2">Bot is typing...</div>';
+
+                setTimeout(() => {
+                    if (action === 'book') {
+                        appendMessage('bot', `
+                            <strong>Great! Let’s reserve your slot.</strong><br>
+                            Available slots today at our <strong>Alpha-1, Greater Noida</strong> clinic:<br>
+                            • 5:30 PM (Dr. Sharma)<br>
+                            • 7:00 PM (Dr. Verma)<br><br>
+                            <em>Tap below to confirm instantly:</em>
+                        `);
+                        renderSimButtons([
+                            { label: 'Confirm 5:30 PM Today', icon: 'fa-solid fa-check', action: 'confirm_slot' },
+                            { label: 'Back to Main Menu', icon: 'fa-solid fa-arrow-left', action: 'menu' }
+                        ]);
+                    } else if (action === 'confirm_slot') {
+                        appendMessage('bot', `
+                            ✅ <strong>Appointment Confirmed!</strong><br>
+                            <strong>ID:</strong> #APX-849<br>
+                            <strong>Time:</strong> Today, 5:30 PM<br><br>
+                            🔔 You’ll receive an automated WhatsApp reminder 2 hours before your visit.
+                        `);
+                        renderSimButtons([
+                            { label: 'Get Clinic Location Pin', icon: 'fa-solid fa-location-dot', action: 'location' },
+                            { label: 'Restart Demo', icon: 'fa-solid fa-rotate-right', action: 'menu' }
+                        ]);
+                    } else if (action === 'brochure') {
+                        appendMessage('bot', `
+                            <div class="bg-slate-100 rounded-lg p-2 mb-1.5 flex items-center gap-2 border border-slate-200">
+                                <i class="fa-solid fa-file-pdf text-rose-600 text-lg"></i>
+                                <div>
+                                    <div class="font-bold text-slate-900 text-xs">Treatments_&_Fee_Guide.pdf</div>
+                                    <div class="text-[10px] text-slate-500">1.2 MB • Sent instantly</div>
+                                </div>
+                            </div>
+                            Here is our complete consultation &amp; treatment fee guide! First-time checkup is <strong>₹300</strong>.
+                        `);
+                        renderSimButtons([
+                            { label: 'Book Visit Now', icon: 'fa-regular fa-calendar-check', action: 'book' },
+                            { label: 'Clinic Location & Timings', icon: 'fa-solid fa-location-dot', action: 'location' }
+                        ]);
+                    } else if (action === 'location') {
+                        appendMessage('bot', `
+                            📍 <strong>Apex Dental &amp; Skin Clinic</strong><br>
+                            Commercial Belt, Alpha-1, Greater Noida (Near Metro Station)<br><br>
+                            🕒 <strong>Timings:</strong> Mon–Sun, 10:00 AM – 8:30 PM<br>
+                            🗺️ <em>Google Maps link sent!</em>
+                        `);
+                        renderSimButtons([
+                            { label: 'Book Visit Now', icon: 'fa-regular fa-calendar-check', action: 'book' },
+                            { label: 'Fees & Brochure', icon: 'fa-solid fa-file-pdf', action: 'brochure' }
+                        ]);
+                    } else {
+                        initSimulator();
+                    }
+                }, 400);
+            }
+
+            function initSimulator() {
+                chatBody.innerHTML = '';
+                appendMessage('user', 'Hi, I want to know consultation fees and timings.');
+                setTimeout(() => {
+                    appendMessage('bot', `
+                        👋 Welcome to <strong>Apex Dental &amp; Skin!</strong><br>
+                        How can we help you today? Tap an option below for an instant reply:
+                    `);
+                    renderSimButtons([
+                        { label: 'Book Visit', icon: 'fa-regular fa-calendar-check', action: 'book' },
+                        { label: 'Fees & Brochure', icon: 'fa-solid fa-file-pdf', action: 'brochure' },
+                        { label: 'Clinic Location', icon: 'fa-solid fa-location-dot', action: 'location' }
+                    ]);
+                }, 250);
+            }
+
+            resetSimBtn.addEventListener('click', initSimulator);
+            initSimulator();
+
+            // -----------------------------------------------------------------
+            // 4. INTERACTIVE INDUSTRY USE-CASE TABS
+            // -----------------------------------------------------------------
+            const industryData = {
+                clinics: {
+                    badge: 'Healthcare & Diagnostics • Greater Noida & Noida',
+                    title: 'Cut Patient No-Shows by 30% & Double Your 5-Star Google Reviews',
+                    desc: 'Built for dental clinics, skin/hair studios, IVF centers, and pathology labs handling daily walk-ins and ad inquiries.',
+                    metric1: { value: '2 Sec', label: 'Lead Response Time' },
+                    metric2: { value: '-30%', label: 'Missed Appointments' },
+                    metric3: { value: '3x', label: 'More Google Reviews' },
+                    steps: [
+                        'Instant auto-reply with doctor timings, consultation fees, and clinic Google Maps pin.',
+                        '24/7 interactive appointment slot booking synced with your reception team inbox.',
+                        'Automated WhatsApp reminder 2 hours before visit + automatic Google Review link 2 hours after checkout.'
+                    ],
+                    waMsg: 'Hi PapaSystem! Show me the WhatsApp automation demo for Clinics & Hospitals.'
+                },
+                coaching: {
+                    badge: 'Education & Skill Academies • Knowledge Park & Sector 62',
+                    title: 'Deliver Fee Brochures Instantly Before Students Call Another Institute',
+                    desc: 'Built for IIT-JEE/NEET coaching centers, UPSC academies, spoken English, and computer training institutes.',
+                    metric1: { value: '100%', label: 'Ad Leads Reached' },
+                    metric2: { value: '+42%', label: 'Demo Class Attendance' },
+                    metric3: { value: '0 Hrs', label: 'Manual PDF Sharing' },
+                    steps: [
+                        'Student clicks your Instagram/Facebook lead ad and receives the course PDF brochure & fee structure in 2 seconds.',
+                        'Automated qualification questions (Class/Target Exam/Batch Preference) routed straight to counselors.',
+                        'Scheduled demo-class reminders and batch-starting broadcast alerts without SIM bans.'
+                    ],
+                    waMsg: 'Hi PapaSystem! Show me the WhatsApp automation demo for Coaching & Institutes.'
+                },
+                realestate: {
+                    badge: 'Property Brokers & Builders • Noida Extension & Yamuna Expressway',
+                    title: 'Send Floor Plans & Book Site Visits While the Buyer Is Still Searching',
+                    desc: 'Built for real estate channel partners, commercial property consultants, and residential builders.',
+                    metric1: { value: '< 5 Sec', label: 'Floor Plan Delivery' },
+                    metric2: { value: '2.5x', label: 'Site Visits Booked' },
+                    metric3: { value: '24/7', label: 'Budget Qualification' },
+                    steps: [
+                        'Instant delivery of project e-brochures, RERA details, and floor-plan PDFs on WhatsApp.',
+                        'Interactive budget & configuration filter (2BHK / 3BHK / Commercial) before assigning to a sales agent.',
+                        'One-tap weekend site-visit scheduler with automated location pin and cab pickup confirmation.'
+                    ],
+                    waMsg: 'Hi PapaSystem! Show me the WhatsApp automation demo for Real Estate & Builders.'
+                },
+                retail: {
+                    badge: 'Showrooms, Salons & D2C • Alpha/Beta Markets & Sector 18',
+                    title: 'Turn Walk-In Buyers Into Repeat Monthly Customers With Official Broadcasts',
+                    desc: 'Built for multi-brand retail stores, unisex salons, gyms, bakeries, and local service brands.',
+                    metric1: { value: '98%', label: 'WhatsApp Open Rate' },
+                    metric2: { value: '5x', label: 'Repeat Walk-Ins' },
+                    metric3: { value: 'Zero', label: 'Number Ban Risk' },
+                    steps: [
+                        'Send compliant festive, weekend, and clearance sale broadcasts with interactive "Claim Offer" buttons.',
+                        'Automated appointment reminders for salons/spas and membership renewal alerts for gyms.',
+                        'Instant digital invoice/order updates and post-purchase loyalty coupons.'
+                    ],
+                    waMsg: 'Hi PapaSystem! Show me the WhatsApp automation demo for Retail Stores & Salons.'
+                }
+            };
+
+            const industryPanel = document.getElementById('industry-panel');
+            const tabButtons = document.querySelectorAll('.industry-tab-btn');
+
+            function renderIndustryTab(key) {
+                const data = industryData[key];
+                const waHref = `https://wa.me/${DEMO_WA_NUMBER}?text=${encodeURIComponent(data.waMsg)}`;
+
+                industryPanel.innerHTML = `
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center chat-animate">
+                        <div class="lg:col-span-7 space-y-5">
+                            <span class="inline-block text-xs font-bold text-brand-700 bg-brand-50 border border-brand-200 px-3 py-1 rounded-full">
+                                ${data.badge}
+                            </span>
+                            <h3 class="font-display font-extrabold text-xl sm:text-3xl text-slate-900 leading-snug">
+                                ${data.title}
+                            </h3>
+                            <p class="text-sm sm:text-base text-slate-600">
+                                ${data.desc}
+                            </p>
+                            <ul class="space-y-3 pt-2">
+                                ${data.steps.map(step => `
+                                    <li class="flex items-start gap-3 text-sm text-slate-700">
+                                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center shrink-0 mt-0.5">
+                                            <i class="fa-solid fa-check text-xs"></i>
+                                        </span>
+                                        <span>${step}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                            <div class="pt-3">
+                                <a href="${waHref}" target="_blank" rel="noopener"
+                                   class="inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-extrabold text-sm px-6 py-3.5 rounded-xl shadow-md transition">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span>Test This Flow on WhatsApp</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-6 sm:p-7 space-y-5">
+                            <div class="text-xs font-bold uppercase tracking-wider text-emerald-400">Expected Impact After 48-Hr Setup</div>
+                            <div class="grid grid-cols-3 gap-3 text-center">
+                                <div class="bg-slate-800 rounded-xl p-3.5 border border-slate-700">
+                                    <div class="font-display font-extrabold text-xl sm:text-2xl text-emerald-400">${data.metric1.value}</div>
+                                    <div class="text-[11px] text-slate-300 mt-1">${data.metric1.label}</div>
+                                </div>
+                                <div class="bg-slate-800 rounded-xl p-3.5 border border-slate-700">
+                                    <div class="font-display font-extrabold text-xl sm:text-2xl text-white">${data.metric2.value}</div>
+                                    <div class="text-[11px] text-slate-300 mt-1">${data.metric2.label}</div>
+                                </div>
+                                <div class="bg-slate-800 rounded-xl p-3.5 border border-slate-700">
+                                    <div class="font-display font-extrabold text-xl sm:text-2xl text-emerald-400">${data.metric3.value}</div>
+                                    <div class="text-[11px] text-slate-300 mt-1">${data.metric3.label}</div>
+                                </div>
+                            </div>
+                            <div class="bg-slate-800/70 border border-slate-700/80 rounded-xl p-4 text-xs text-slate-300 leading-relaxed">
+                                <i class="fa-solid fa-wand-magic-sparkles text-emerald-400 mr-1.5"></i>
+                                <strong>Included in Setup:</strong> Custom flow design, template copywriting, Meta approval, and 20-minute staff training.
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            tabButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    tabButtons.forEach(b => {
+                        b.classList.remove('bg-slate-900', 'text-white', 'shadow-sm');
+                        b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                    });
+                    btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                    btn.classList.add('bg-slate-900', 'text-white', 'shadow-sm');
+                    renderIndustryTab(btn.getAttribute('data-tab'));
+                });
+            });
+
+            renderIndustryTab('clinics');
+
+            // -----------------------------------------------------------------
+            // 5. INTERACTIVE ROI & META COST CALCULATOR
+            // -----------------------------------------------------------------
+            const chatSlider = document.getElementById('chat-slider');
+            const sliderBadge = document.getElementById('slider-value-badge');
+            const billableCountEl = document.getElementById('billable-count');
+            const metaUsageCostEl = document.getElementById('meta-usage-cost');
+            const recPlanNameEl = document.getElementById('recommended-plan-name');
+            const papaPlanCostEl = document.getElementById('papa-plan-cost');
+            const totalMonthlyEl = document.getElementById('total-monthly-cost');
+            const monthlySavingsEl = document.getElementById('monthly-savings');
+
+            function updateCalculator() {
+                const totalMsgs = parseInt(chatSlider.value, 10);
+                sliderBadge.textContent = `${totalMsgs.toLocaleString('en-IN')} msgs`;
+
+                // First 1,000 inbound service conversations are free by Meta
+                const billableMsgs = Math.max(0, totalMsgs - 1000);
+                billableCountEl.textContent = billableMsgs.toLocaleString('en-IN');
+
+                // Blended realistic SMB rate: 50% utility (~₹0.22 incl platform) + 50% marketing (~₹0.96 incl platform) = ~₹0.59/msg
+                const metaCost = Math.round(billableMsgs * 0.59);
+
+                // Recommend Starter up to 2,500 msgs, Growth above 2,500 msgs
+                const isGrowth = totalMsgs > 2500;
+                const planName = isGrowth ? 'Growth' : 'Starter';
+                const planFee = isGrowth ? 3999 : 2499;
+
+                const totalMonthly = metaCost + planFee;
+                const agencyBenchmark = 20000;
+                const savings = Math.max(0, agencyBenchmark - totalMonthly);
+
+                metaUsageCostEl.textContent = `₹${metaCost.toLocaleString('en-IN')}`;
+                recPlanNameEl.textContent = planName;
+                papaPlanCostEl.textContent = `₹${planFee.toLocaleString('en-IN')}`;
+                totalMonthlyEl.textContent = `₹${totalMonthly.toLocaleString('en-IN')}`;
+                monthlySavingsEl.textContent = `₹${savings.toLocaleString('en-IN')}`;
+            }
+
+            chatSlider.addEventListener('input', updateCalculator);
+            updateCalculator();
+
+            // -----------------------------------------------------------------
+            // 6. PRICING BUTTON -> PREFILL PLAN IN LEAD FORM
+            // -----------------------------------------------------------------
+            document.querySelectorAll('[data-select-plan]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const chosenPlan = btn.getAttribute('data-select-plan');
+                    const planSelect = document.getElementById('lead-plan');
+                    if (planSelect) {
+                        planSelect.value = chosenPlan;
+                    }
+                });
+            });
+
+            // -----------------------------------------------------------------
+            // 7. FAQ ACCORDION
+            // -----------------------------------------------------------------
+            document.querySelectorAll('.faq-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const content = btn.nextElementSibling;
+                    const icon = btn.querySelector('i');
+                    const isHidden = content.classList.contains('hidden');
+
+                    document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+                    document.querySelectorAll('.faq-btn i').forEach(i => i.classList.remove('rotate-180'));
+
+                    if (isHidden) {
+                        content.classList.remove('hidden');
+                        icon.classList.add('rotate-180');
+                    }
+                });
+            });
+
+            // -----------------------------------------------------------------
+            // 8. LEAD CAPTURE FORM SUBMISSION + INSTANT WHATSAPP HANDOFF
+            // -----------------------------------------------------------------
+            const leadForm = document.getElementById('papa-lead-form');
+            const successBox = document.getElementById('form-success-box');
+            const successText = document.getElementById('form-success-text');
+            const waRedirectBtn = document.getElementById('form-wa-redirect');
+
+            leadForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('lead-name').value.trim();
+                const business = document.getElementById('lead-business').value.trim();
+                const phone = document.getElementById('lead-phone').value.trim();
+                const category = document.getElementById('lead-category').value;
+                const plan = document.getElementById('lead-plan').value;
+
+                const waSummary = `Hi PapaSystem! I'd like a 48-Hour WhatsApp API Setup.\n• Name: ${name}\n• Business: ${business}\n• Category: ${category}\n• Phone: +91 ${phone}\n• Plan: ${plan}`;
+                const waUrl = `https://wa.me/${DEMO_WA_NUMBER}?text=${encodeURIComponent(waSummary)}`;
+
+                leadForm.classList.add('hidden');
+                successBox.classList.remove('hidden');
+                successText.innerHTML = `Thank you, <strong>${name}</strong>! We have queued a customized <strong>${category}</strong> demo for <strong>${business}</strong> (+91 ${phone}). Tap below to start your priority WhatsApp chat immediately.`;
+                waRedirectBtn.href = waUrl;
+            });
+
+            // -----------------------------------------------------------------
+            // 9. LEGAL POLICY MODAL VIEWER (DPDP Act, Terms, Refund Policy)
+            // -----------------------------------------------------------------
+            const legalModal = document.getElementById('legal-modal');
+            const legalTitle = document.getElementById('legal-modal-title');
+            const legalBody = document.getElementById('legal-modal-body');
+
+            const legalDocs = {
+                privacy: {
+                    title: 'Privacy Policy (DPDP Act 2023 & Meta Cloud API Compliant)',
+                    content: `
+                        <p><strong>Effective Date:</strong> January 1, 2026 | <strong>Entity:</strong> PapaSystem (papasystem.in), Greater Noida, Uttar Pradesh, India.</p>
+                        <p><strong>1. Information We Collect:</strong> When you submit an inquiry form or interact with our WhatsApp demo bot, we collect your name, business name, phone number, and business category solely to provide WhatsApp Business API consultation, onboarding, and support services.</p>
+                        <p><strong>2. Compliance with India's Digital Personal Data Protection (DPDP) Act:</strong> We process personal data strictly on the basis of explicit user consent. We never sell, rent, or trade client or end-customer contact databases to third parties.</p>
+                        <p><strong>3. Meta WhatsApp Cloud API Data Handling:</strong> All client messaging pipelines operate on Meta's official encrypted Cloud API infrastructure. Client billing cards and Meta Business Manager credentials remain strictly under the client's sole ownership.</p>
+                        <p><strong>4. Data Deletion & Grievance Contact:</strong> To request access, correction, or deletion of your contact records, contact us via our official WhatsApp support channel listed on papasystem.in.</p>
+                    `
+                },
+                terms: {
+                    title: 'Terms of Service & Anti-Spam Policy',
+                    content: `
+                        <p><strong>1. Scope of Service:</strong> PapaSystem provides done-for-you onboarding, chatbot flow configuration, template submission, and ongoing campaign management on the Official WhatsApp Business Cloud API.</p>
+                        <p><strong>2. Strict Anti-Spam & Meta Policy Compliance:</strong> Clients agree to comply with Meta's WhatsApp Business Messaging Policy and Commerce Policy. Unsolicited bulk messaging to scraped or non-opted-in phone numbers is strictly prohibited. PapaSystem reserves the right to suspend accounts that violate Meta's anti-spam guidelines.</p>
+                        <p><strong>3. Direct Meta Billing:</strong> Monthly management fees paid to PapaSystem cover software dashboard access, automation setup, and support. Direct WhatsApp conversation fees charged by Meta Platforms, Inc. are billed directly to the client's attached payment method inside Meta Business Manager.</p>
+                    `
+                },
+                refund: {
+                    title: 'Refund & Cancellation Policy',
+                    content: `
+                        <p><strong>1. One-Time Setup & Verification Fee:</strong> Because our team invests manual engineering and copywriting hours immediately upon kickoff to verify your Meta Business Manager and build custom flows, one-time setup fees are non-refundable once onboarding work has commenced. If Meta rejects business verification due to unsupported business categories prior to setup, 100% of the setup fee is refunded.</p>
+                        <p><strong>2. Monthly Management Retainers:</strong> All monthly plans are billed month-to-month with zero lock-in contracts. You may cancel your upcoming monthly renewal at any time by notifying us at least 5 days before your next billing date.</p>
+                        <p><strong>3. Direct Meta Charges:</strong> Any conversation charges billed directly by Meta to your credit/debit card are governed by Meta Platforms, Inc.'s billing terms.</p>
+                    `
+                }
+            };
+
+            document.querySelectorAll('[data-legal]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const doc = legalDocs[btn.getAttribute('data-legal')];
+                    legalTitle.textContent = doc.title;
+                    legalBody.innerHTML = doc.content;
+                    legalModal.classList.remove('hidden');
+                });
+            });
+
+            function closeLegal() {
+                legalModal.classList.add('hidden');
+            }
+            document.getElementById('close-legal-modal').addEventListener('click', closeLegal);
+            document.getElementById('close-legal-btn').addEventListener('click', closeLegal);
+            legalModal.addEventListener('click', (e) => {
+                if (e.target === legalModal) closeLegal();
+            });
+        });
+    </script>
+</body>
+</html>
