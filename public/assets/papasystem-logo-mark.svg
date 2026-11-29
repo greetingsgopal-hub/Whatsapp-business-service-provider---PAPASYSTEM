@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 10 105 110" width="105" height="110" fill="none" role="img" aria-label="PapaSystem logo mark">
+  <defs>
+    <linearGradient id="papaBlueGrad" x1="15" y1="15" x2="95" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0088FF"/>
+      <stop offset="55%" stop-color="#0066E6"/>
+      <stop offset="100%" stop-color="#0044B8"/>
+    </linearGradient>
+    <linearGradient id="papaGreenGrad" x1="38" y1="68" x2="115" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#15803D"/>
+      <stop offset="50%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#7DD3FC" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0088FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <path d="M22 30C22 23.3726 27.3726 18 34 18H64C84.9868 18 100 31.8 100 50.5C100 69.2 84.9868 83 64 83H45C38.5 83 35 86.5 35 93V102C35 107.523 30.5228 112 25 112H22V30Z" fill="url(#papaBlueGrad)"/>
+  <path d="M40 36H62C73.5 36 81 42.2 81 50.5C81 58.8 73.5 65 62 65H40V36Z" fill="#FFFFFF"/>
+  <path d="M68 27L76 35H84" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <circle cx="68" cy="27" r="7" fill="url(#nodeGlow)"/>
+  <circle cx="68" cy="27" r="2.8" fill="#FFFFFF"/>
+  <path d="M36 66C57 67 77 56 91 34L82 29L112 15L110 47L101 41C84 65 60 73 36 66Z" fill="url(#papaGreenGrad)"/>
+</svg>
